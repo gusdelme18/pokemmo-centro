@@ -42,88 +42,54 @@
         <section id="league" class="group active">
             <div class="section-head">
                 <div>
-                    <h2>Liga Pokémon</h2>
+                    <h2>Liga Pokémon (Counters Recomendados)</h2>
                     <div class="sub">
-                        Equipos recomendados para el Alto Mando y Campeón por región
+                        Pokémon que TÚ puedes llevar para vencer al Alto Mando y Campeón de cada región
                     </div>
                 </div>
                 <span class="pill">Prioridad 3 · generar dinero</span>
             </div>
             <div class="notice">
-                La Liga es un combate de 6v6 en formato dúo contra equipos de Nivel
-                80-85 . Necesitas un equipo específico para dobles. La estrategia más
-                común es usar pantallas y boosts para barrer con un solo Pokémon .
+                Esta sección muestra <b>equipos counter sugeridos para ti</b>. Los niveles son aproximados para el
+                primer desafío. La estrategia general es llevar cobertura de tipos (Hielo, Eléctrico, Psíquico, Tierra,
+                Lucha) y Pokémon con buenas estadísticas ofensivas. Si tienes problemas, puedes subir un poco más de
+                nivel o mejorar los objetos equipados. Hay muchas más opciones viables; estas son solo algunas de las
+                más recomendadas por la comunidad.
             </div>
 
             <div class="team-tabs">
-                <button class="active" onclick="showTeam('league-kanto', this)">
-                    Kanto
-                </button>
+                <button class="active" onclick="showTeam('league-kanto', this)">Kanto</button>
                 <button onclick="showTeam('league-johto', this)">Johto</button>
                 <button onclick="showTeam('league-hoenn', this)">Hoenn</button>
                 <button onclick="showTeam('league-sinnoh', this)">Sinnoh</button>
                 <button onclick="showTeam('league-unova', this)">Teselia</button>
             </div>
 
-            <!-- KANTO -->
+            <!-- KANTO: Counters recomendados -->
             <div id="league-kanto" class="team-content active">
-                <h3>Kanto · Nivel 80-85</h3>
+                <h3>Kanto · Equipo Counter (Nv. 55-60)</h3>
                 <div class="cards">
                     <div class="card">
                         <div class="card-top water">
                             <img
-                                src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/131.png" />
+                                src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/121.png" />
                             <div>
-                                <h3>Lapras</h3>
-                                <div class="role">Líder Lorelei · Nv. 82</div>
+                                <h3>Starmie</h3>
+                                <div class="role">Atacante especial / Cobertura</div>
                             </div>
                         </div>
                         <div class="card-body">
-                            <div class="stats">
-                                <span>Tipo</span><span>Agua / Hielo</span><span>Objeto</span><span>No
-                                    especificado</span><span>Habilidad</span><span>Absorbe Agua /
-                                    Caparazón</span><span>Naturaleza</span><span>Modesta</span><span>IV</span><span>5×31</span><span>EV</span><span>252
-                                    At. Esp. / 252 Vel.</span>
-                            </div>
-                            <div class="moves">
-                                <b class="type-ice">Ventisca <span class="type-tag">Hielo</span>
-                                    <span class="src-tag">MT</span></b><b class="type-water">Surf <span
-                                        class="type-tag">Agua</span>
-                                    <span class="src-tag">MO</span></b><b class="type-electric">Rayo <span
-                                        class="type-tag">Eléctrico</span>
-                                    <span class="src-tag">MT</span></b>
-                            </div>
-                            <p class="small">
-                                Sus Pokémon de Agua/Hielo resisten Fuego. Usa Rayo o
-                                Energibola para cubrir .
-                            </p>
-                        </div>
-                    </div>
-                    <div class="card">
-                        <div class="card-top fighting">
-                            <img
-                                src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/68.png" />
-                            <div>
-                                <h3>Machamp</h3>
-                                <div class="role">Líder Bruno · Nv. 83</div>
-                            </div>
-                        </div>
-                        <div class="card-body">
-                            <div class="stats">
-                                <span>Tipo</span><span>Lucha</span><span>Objeto</span><span>No
-                                    especificado</span><span>Habilidad</span><span>Agallas / Foco
-                                    Interno</span><span>Naturaleza</span><span>Firme</span><span>IV</span><span>5×31</span><span>EV</span><span>252
-                                    Ataque / 252 Vel.</span>
-                            </div>
-                            <div class="moves">
-                                <b class="type-fighting">A Bocajarro <span class="type-tag">Lucha</span>
-                                    <span class="src-tag">Nivel</span></b><b class="type-rock">Roca Afilada <span
-                                        class="type-tag">Roca</span>
-                                    <span class="src-tag">MT</span></b>
-                            </div>
-                            <p class="small">
-                                Los tipos Lucha son débiles a Psíquico. Un atacante especial
-                                con Psíquico lo elimina sin problemas .
+                            <div class="stats"><span>Objeto</span><span class="item-row">Restos / Gafas
+                                    Elegidas</span><span>Habilidad</span><span>Cura
+                                    Natural</span><span>Naturaleza</span><span>Miedosa</span><span>IV</span><span>5×31</span><span>EV</span><span>252
+                                    At. Esp. / 252 Vel.</span></div>
+                            <div class="moves"><b class="type-water">Surf <span class="type-tag">Agua</span></b><b
+                                    class="type-psychic">Psíquico <span class="type-tag">Psíquico</span></b><b
+                                    class="type-electric">Rayo <span class="type-tag">Eléctrico</span></b><b
+                                    class="type-ice">Rayo Hielo <span class="type-tag">Hielo</span></b></div>
+                            <p class="small">Uno de los mejores Pokémon para Kanto. Su cobertura de
+                                Agua/Psíquico/Eléctrico/Hielo te sirve para Lorelei, Bruno, Agatha y Lance. La comunidad
+                                lo considera el "carry" definitivo para la historia de Kanto [citation:7][citation:11].
                             </p>
                         </div>
                     </div>
@@ -133,145 +99,66 @@
                                 src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/94.png" />
                             <div>
                                 <h3>Gengar</h3>
-                                <div class="role">Líder Agatha · Nv. 83</div>
+                                <div class="role">Atacante especial / Anti-Psíquico</div>
                             </div>
                         </div>
                         <div class="card-body">
-                            <div class="stats">
-                                <span>Tipo</span><span>Fantasma / Veneno</span><span>Objeto</span><span>No
-                                    especificado</span><span>Habilidad</span><span>Cuerpo
+                            <div class="stats"><span>Objeto</span><span class="item-row">Bola Luminosa /
+                                    Restos</span><span>Habilidad</span><span>Cuerpo
                                     Maldito</span><span>Naturaleza</span><span>Miedosa</span><span>IV</span><span>5×31</span><span>EV</span><span>252
-                                    At. Esp. / 252 Vel.</span>
-                            </div>
-                            <div class="moves">
-                                <b class="type-ghost">Bola Sombra <span class="type-tag">Fantasma</span>
-                                    <span class="src-tag">MT</span></b><b class="type-poison">Puya Nociva <span
-                                        class="type-tag">Veneno</span>
-                                    <span class="src-tag">MT</span></b>
-                            </div>
-                            <p class="small">
-                                Rápido, pero un Volcarona con +1 de Velocidad lo supera.
-                                Cuidado con Maldición si está bajo de PS .
-                            </p>
-                        </div>
-                    </div>
-                    <div class="card">
-                        <div class="card-top dragon">
-                            <img
-                                src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/149.png" />
-                            <div>
-                                <h3>Dragonite</h3>
-                                <div class="role">Líder Lance · Nv. 84</div>
-                            </div>
-                        </div>
-                        <div class="card-body">
-                            <div class="stats">
-                                <span>Tipo</span><span>Dragón / Volador</span><span>Objeto</span><span>No
-                                    especificado</span><span>Habilidad</span><span>Foco
-                                    Interno</span><span>Naturaleza</span><span>Firme</span><span>IV</span><span>5×31</span><span>EV</span><span>252
-                                    Ataque / 252 Vel.</span>
-                            </div>
-                            <div class="moves">
-                                <b class="type-dragon">Garra Dragón <span class="type-tag">Dragón</span>
-                                    <span class="src-tag">Nivel</span></b><b class="type-flying">Pájaro Osado <span
-                                        class="type-tag">Volador</span>
-                                    <span class="src-tag">Nivel</span></b>
-                            </div>
-                            <p class="small">
-                                Recibe mucho daño de movimientos de Hielo. Un atacante con
-                                Ventisca o Rayo Hielo lo debilita rápido .
-                            </p>
+                                    At. Esp. / 252 Vel.</span></div>
+                            <div class="moves"><b class="type-ghost">Bola Sombra <span
+                                        class="type-tag">Fantasma</span></b><b class="type-poison">Puya Nociva <span
+                                        class="type-tag">Veneno</span></b><b class="type-grass">Gigadrenado <span
+                                        class="type-tag">Planta</span></b><b class="type-electric">Rayo <span
+                                        class="type-tag">Eléctrico</span></b></div>
+                            <p class="small">Bola Sombra es súper efectivo contra los Psíquicos de Bruno y Agatha.
+                                Gigadrenado te ayuda contra los Agua/Hielo de Lorelei [citation:11].</p>
                         </div>
                     </div>
                     <div class="card">
                         <div class="card-top normal">
                             <img
-                                src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/18.png" />
+                                src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/143.png" />
                             <div>
-                                <h3>Pidgeot</h3>
-                                <div class="role">Campeón Azul · Nv. 85</div>
+                                <h3>Snorlax</h3>
+                                <div class="role">Tanque / Atacante físico</div>
                             </div>
                         </div>
                         <div class="card-body">
-                            <div class="stats">
-                                <span>Tipo</span><span>Normal / Volador</span><span>Objeto</span><span>No
-                                    especificado</span><span>Habilidad</span><span>Vista Lince /
-                                    Tumbos</span><span>Naturaleza</span><span>Alegre</span><span>IV</span><span>5×31</span><span>EV</span><span>252
-                                    Ataque / 252 Vel.</span>
-                            </div>
-                            <div class="moves">
-                                <b class="type-flying">Pájaro Osado <span class="type-tag">Volador</span>
-                                    <span class="src-tag">Nivel</span></b><b class="type-normal">Velocidad Extrema <span
-                                        class="type-tag">Normal</span>
-                                    <span class="src-tag">Nivel</span></b>
-                            </div>
-                            <p class="small">
-                                Equipo mixto con mucha cobertura. Rhydon es Tierra/Roca: evita
-                                Fuego y usa Surf o Energibola .
-                            </p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- JOHTO -->
-            <div id="league-johto" class="team-content">
-                <h3>Johto · Nivel 80-85</h3>
-                <div class="cards">
-                    <div class="card">
-                        <div class="card-top psychic">
-                            <img
-                                src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/178.png" />
-                            <div>
-                                <h3>Xatu</h3>
-                                <div class="role">Líder Will · Nv. 82</div>
-                            </div>
-                        </div>
-                        <div class="card-body">
-                            <div class="stats">
-                                <span>Tipo</span><span>Psíquico / Volador</span><span>Objeto</span><span>No
-                                    especificado</span><span>Habilidad</span><span>Sincronía / Espejo
-                                    Mágico</span><span>Naturaleza</span><span>Miedosa</span><span>IV</span><span>5×31</span><span>EV</span><span>252
-                                    At. Esp. / 252 Vel.</span>
-                            </div>
-                            <div class="moves">
-                                <b class="type-psychic">Psíquico <span class="type-tag">Psíquico</span>
-                                    <span class="src-tag">MT</span></b><b class="type-flying">Aire Afilado <span
-                                        class="type-tag">Volador</span>
-                                    <span class="src-tag">MT</span></b>
-                            </div>
-                            <p class="small">
-                                Débil a Siniestro y Fantasma. Un atacante físico con Triturar
-                                o Tajo Umbrío lo elimina.
-                            </p>
+                            <div class="stats"><span>Objeto</span><span
+                                    class="item-row">Restos</span><span>Habilidad</span><span>Sebo /
+                                    Inmunidad</span><span>Naturaleza</span><span>Firme</span><span>IV</span><span>5×31</span><span>EV</span><span>252
+                                    Ataque / 252 PS</span></div>
+                            <div class="moves"><b class="type-normal">Golpe Cuerpo <span
+                                        class="type-tag">Normal</span></b><b class="type-dark">Triturar <span
+                                        class="type-tag">Siniestro</span></b><b class="type-ground">Terremoto <span
+                                        class="type-tag">Tierra</span></b><b class="type-normal">Descanso <span
+                                        class="type-tag">Normal</span></b></div>
+                            <p class="small">Aguanta mucho y pega fuerte. Su habilidad Sebo le da resistencia extra a
+                                Fuego/Hielo. Es un pilar para cualquier equipo de Kanto.</p>
                         </div>
                     </div>
                     <div class="card">
-                        <div class="card-top poison">
+                        <div class="card-top electric">
                             <img
-                                src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/169.png" />
+                                src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/135.png" />
                             <div>
-                                <h3>Crobat</h3>
-                                <div class="role">Líder Koga · Nv. 82</div>
+                                <h3>Jolteon</h3>
+                                <div class="role">Atacante especial / Velocidad</div>
                             </div>
                         </div>
                         <div class="card-body">
-                            <div class="stats">
-                                <span>Tipo</span><span>Veneno / Volador</span><span>Objeto</span><span>No
-                                    especificado</span><span>Habilidad</span><span>Foco
-                                    Interno</span><span>Naturaleza</span><span>Alegre</span><span>IV</span><span>5×31</span><span>EV</span><span>252
-                                    Ataque / 252 Vel.</span>
-                            </div>
-                            <div class="moves">
-                                <b class="type-poison">Puya Nociva <span class="type-tag">Veneno</span>
-                                    <span class="src-tag">MT</span></b><b class="type-flying">Pájaro Osado <span
-                                        class="type-tag">Volador</span>
-                                    <span class="src-tag">Nivel</span></b>
-                            </div>
-                            <p class="small">
-                                Rápido, pero un Volcarona con +1 de Velocidad lo supera.
-                                Cuidado con Tóxico .
-                            </p>
+                            <div class="stats"><span>Objeto</span><span class="item-row">Gafas
+                                    Elegidas</span><span>Habilidad</span><span>Absorbe
+                                    Elec</span><span>Naturaleza</span><span>Miedosa</span><span>IV</span><span>5×31</span><span>EV</span><span>252
+                                    At. Esp. / 252 Vel.</span></div>
+                            <div class="moves"><b class="type-electric">Rayo <span
+                                        class="type-tag">Eléctrico</span></b><b class="type-electric">Voltio Cruel <span
+                                        class="type-tag">Eléctrico</span></b><b class="type-normal">Onda Trueno <span
+                                        class="type-tag">Normal</span></b></div>
+                            <p class="small">Su velocidad y ataque especial te ayudan contra Lorelei (Agua/Hielo) y
+                                Lance (Volador). Es una opción muy recomendada para Kanto [citation:11].</p>
                         </div>
                     </div>
                     <div class="card">
@@ -280,199 +167,163 @@
                                 src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/107.png" />
                             <div>
                                 <h3>Hitmonchan</h3>
-                                <div class="role">Líder Bruno · Nv. 83</div>
+                                <div class="role">Atacante físico / Cobertura de puños</div>
                             </div>
                         </div>
                         <div class="card-body">
-                            <div class="stats">
-                                <span>Tipo</span><span>Lucha</span><span>Objeto</span><span>No
-                                    especificado</span><span>Habilidad</span><span>Puño
+                            <div class="stats"><span>Objeto</span><span class="item-row">Puño Metálico / Cinta
+                                    Elegida</span><span>Habilidad</span><span>Puño
                                     Férreo</span><span>Naturaleza</span><span>Firme</span><span>IV</span><span>5×31</span><span>EV</span><span>252
-                                    Ataque / 252 Vel.</span>
-                            </div>
-                            <div class="moves">
-                                <b class="type-fighting">Puño Drenaje <span class="type-tag">Lucha</span>
-                                    <span class="src-tag">MT</span></b><b class="type-ice">Puño Hielo <span
-                                        class="type-tag">Hielo</span>
-                                    <span class="src-tag">MT</span></b>
-                            </div>
-                            <p class="small">
-                                Débil a Psíquico y Volador. Un atacante especial con Psíquico
-                                lo maneja bien.
-                            </p>
+                                    Ataque / 252 Vel.</span></div>
+                            <div class="moves"><b class="type-fighting">Puño Drenaje <span
+                                        class="type-tag">Lucha</span></b><b class="type-ice">Puño Hielo <span
+                                        class="type-tag">Hielo</span></b><b class="type-electric">Puño Trueno <span
+                                        class="type-tag">Eléctrico</span></b><b class="type-fire">Puño Fuego <span
+                                        class="type-tag">Fuego</span></b></div>
+                            <p class="small">Con Puño Férreo y los puños elementales, tiene una cobertura excelente para
+                                toda la Liga. Si lo consigues con esta habilidad, es muy fiable.</p>
                         </div>
                     </div>
+                    <!-- NUEVOS -->
                     <div class="card">
-                        <div class="card-top ghost">
+                        <div class="card-top psychic">
                             <img
-                                src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/94.png" />
+                                src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/65.png" />
                             <div>
-                                <h3>Gengar</h3>
-                                <div class="role">Líder Agatha · Nv. 83</div>
+                                <h3>Alakazam</h3>
+                                <div class="role">Atacante especial / Anti-Lucha</div>
                             </div>
                         </div>
                         <div class="card-body">
-                            <div class="stats">
-                                <span>Tipo</span><span>Fantasma / Veneno</span><span>Objeto</span><span>No
-                                    especificado</span><span>Habilidad</span><span>Cuerpo
-                                    Maldito</span><span>Naturaleza</span><span>Miedosa</span><span>IV</span><span>5×31</span><span>EV</span><span>252
-                                    At. Esp. / 252 Vel.</span>
-                            </div>
-                            <div class="moves">
-                                <b class="type-ghost">Bola Sombra <span class="type-tag">Fantasma</span>
-                                    <span class="src-tag">MT</span></b><b class="type-poison">Puya Nociva <span
-                                        class="type-tag">Veneno</span>
-                                    <span class="src-tag">MT</span></b>
-                            </div>
-                            <p class="small">
-                                Cuidado con Maldición. Un atacante físico con Triturar lo
-                                debilita rápido.
-                            </p>
+                            <div class="stats"><span>Objeto</span><span class="item-row">Gafas Elegidas / Cuchara
+                                    Torcida</span><span>Habilidad</span><span>Sincronía / Foco
+                                    Interno</span><span>Naturaleza</span><span>Miedosa</span><span>IV</span><span>5×31</span><span>EV</span><span>252
+                                    At. Esp. / 252 Vel.</span></div>
+                            <div class="moves"><b class="type-psychic">Psíquico <span
+                                        class="type-tag">Psíquico</span></b><b class="type-fighting">Onda Certera <span
+                                        class="type-tag">Lucha</span></b><b class="type-ghost">Bola Sombra <span
+                                        class="type-tag">Fantasma</span></b><b class="type-electric">Rayo <span
+                                        class="type-tag">Eléctrico</span></b></div>
+                            <p class="small">Extremadamente rápido y con un At. Esp. altísimo. Psíquico destruye a los
+                                Pokémon de Bruno y Agatha. Onda Certera te da cobertura contra Normales y Siniestros
+                                [citation:11].</p>
                         </div>
                     </div>
                     <div class="card">
-                        <div class="card-top dragon">
+                        <div class="card-top water">
                             <img
-                                src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/149.png" />
+                                src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/130.png" />
                             <div>
-                                <h3>Dragonite</h3>
-                                <div class="role">Campeón Lance · Nv. 85</div>
+                                <h3>Gyarados</h3>
+                                <div class="role">Atacante físico / Danza Dragón</div>
                             </div>
                         </div>
                         <div class="card-body">
-                            <div class="stats">
-                                <span>Tipo</span><span>Dragón / Volador</span><span>Objeto</span><span>No
-                                    especificado</span><span>Habilidad</span><span>Foco
-                                    Interno</span><span>Naturaleza</span><span>Firme</span><span>IV</span><span>5×31</span><span>EV</span><span>252
-                                    Ataque / 252 Vel.</span>
+                            <div class="stats"><span>Objeto</span><span class="item-row">Restos / Baya
+                                    Zidra</span><span>Habilidad</span><span>Intimidación</span><span>Naturaleza</span><span>Alegre</span><span>IV</span><span>5×31</span><span>EV</span><span>252
+                                    Ataque / 252 Vel.</span></div>
+                            <div class="moves"><b class="type-water">Cascada <span class="type-tag">Agua</span></b><b
+                                    class="type-dark">Triturar <span class="type-tag">Siniestro</span></b><b
+                                    class="type-ice">Rayo Hielo <span class="type-tag">Hielo</span></b><b
+                                    class="type-normal">Danza Dragón <span class="type-tag">Normal</span></b></div>
+                            <p class="small">Con Danza Dragón, puede barrer equipos enteros. Intimidación ayuda a
+                                aguantar golpes físicos. La comunidad lo menciona como una opción muy sólida para la
+                                historia [citation:7].</p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-top water">
+                            <img
+                                src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/131.png" />
+                            <div>
+                                <h3>Lapras</h3>
+                                <div class="role">Atacante especial / Cobertura Hielo</div>
                             </div>
-                            <div class="moves">
-                                <b class="type-dragon">Garra Dragón <span class="type-tag">Dragón</span>
-                                    <span class="src-tag">Nivel</span></b><b class="type-flying">Pájaro Osado <span
-                                        class="type-tag">Volador</span>
-                                    <span class="src-tag">Nivel</span></b>
-                            </div>
-                            <p class="small">
-                                Recibe mucho daño de Hielo. Un atacante con Ventisca lo
-                                debilita rápido.
-                            </p>
+                        </div>
+                        <div class="card-body">
+                            <div class="stats"><span>Objeto</span><span class="item-row">Restos / Gafas
+                                    Elegidas</span><span>Habilidad</span><span>Absorbe Agua /
+                                    Caparazón</span><span>Naturaleza</span><span>Modesta</span><span>IV</span><span>5×31</span><span>EV</span><span>252
+                                    At. Esp. / 252 PS</span></div>
+                            <div class="moves"><b class="type-ice">Rayo Hielo <span class="type-tag">Hielo</span></b><b
+                                    class="type-water">Surf <span class="type-tag">Agua</span></b><b
+                                    class="type-electric">Rayo <span class="type-tag">Eléctrico</span></b><b
+                                    class="type-normal">Canto Helado <span class="type-tag">Hielo</span></b></div>
+                            <p class="small">Un clásico para Kanto. Con Rayo Hielo y Rayo, puede lidiar con los Dragón
+                                de Lance y los Agua de Lorelei. Es resistente y fácil de usar [citation:11].</p>
                         </div>
                     </div>
                 </div>
             </div>
 
-            <!-- HOENN -->
-            <div id="league-hoenn" class="team-content">
-                <h3>Hoenn · Nivel 80-85</h3>
+            <!-- JOHTO: Counters recomendados -->
+            <div id="league-johto" class="team-content">
+                <h3>Johto · Equipo Counter (Nv. 45-50)</h3>
                 <div class="cards">
                     <div class="card">
-                        <div class="card-top ice">
+                        <div class="card-top water">
                             <img
-                                src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/362.png" />
+                                src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/160.png" />
                             <div>
-                                <h3>Glalie</h3>
-                                <div class="role">Líder Glacia · Nv. 82</div>
+                                <h3>Feraligatr</h3>
+                                <div class="role">Atacante físico / Agua</div>
                             </div>
                         </div>
                         <div class="card-body">
-                            <div class="stats">
-                                <span>Tipo</span><span>Hielo</span><span>Objeto</span><span>No
-                                    especificado</span><span>Habilidad</span><span>Foco Interno / Cuerpo
-                                    Helado</span><span>Naturaleza</span><span>Miedosa</span><span>IV</span><span>5×31</span><span>EV</span><span>252
-                                    At. Esp. / 252 Vel.</span>
-                            </div>
-                            <div class="moves">
-                                <b class="type-ice">Ventisca <span class="type-tag">Hielo</span>
-                                    <span class="src-tag">MT</span></b><b class="type-ghost">Bola Sombra <span
-                                        class="type-tag">Fantasma</span>
-                                    <span class="src-tag">MT</span></b>
-                            </div>
-                            <p class="small">
-                                Débil a Fuego, Lucha, Roca y Acero. Un atacante de Fuego lo
-                                elimina fácilmente.
-                            </p>
+                            <div class="stats"><span>Objeto</span><span class="item-row">Restos / Agua
+                                    Mística</span><span>Habilidad</span><span>Torrente</span><span>Naturaleza</span><span>Firme</span><span>IV</span><span>5×31</span><span>EV</span><span>252
+                                    Ataque / 252 Vel.</span></div>
+                            <div class="moves"><b class="type-water">Cascada <span class="type-tag">Agua</span></b><b
+                                    class="type-ice">Colmillo Hielo <span class="type-tag">Hielo</span></b><b
+                                    class="type-ground">Terremoto <span class="type-tag">Tierra</span></b><b
+                                    class="type-dark">Triturar <span class="type-tag">Siniestro</span></b></div>
+                            <p class="small">Un inicial muy sólido. Colmillo Hielo te sirve contra los Dragón de Lance,
+                                y Terremoto contra los tipos Fuego/Eléctrico.</p>
                         </div>
                     </div>
                     <div class="card">
-                        <div class="card-top fighting">
+                        <div class="card-top electric">
                             <img
-                                src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/297.png" />
+                                src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/181.png" />
                             <div>
-                                <h3>Hariyama</h3>
-                                <div class="role">Líder Sixto · Nv. 83</div>
+                                <h3>Ampharos</h3>
+                                <div class="role">Atacante especial / Eléctrico</div>
                             </div>
                         </div>
                         <div class="card-body">
-                            <div class="stats">
-                                <span>Tipo</span><span>Lucha</span><span>Objeto</span><span>No
-                                    especificado</span><span>Habilidad</span><span>Agallas /
-                                    Sebo</span><span>Naturaleza</span><span>Firme</span><span>IV</span><span>5×31</span><span>EV</span><span>252
-                                    Ataque / 252 PS</span>
-                            </div>
-                            <div class="moves">
-                                <b class="type-fighting">A Bocajarro <span class="type-tag">Lucha</span>
-                                    <span class="src-tag">Nivel</span></b><b class="type-rock">Roca Afilada <span
-                                        class="type-tag">Roca</span>
-                                    <span class="src-tag">MT</span></b>
-                            </div>
-                            <p class="small">
-                                Débil a Psíquico y Volador. Un atacante especial con Psíquico
-                                lo maneja.
-                            </p>
+                            <div class="stats"><span>Objeto</span><span class="item-row">Imán / Gafas
+                                    Elegidas</span><span>Habilidad</span><span>Electricidad
+                                    Estática</span><span>Naturaleza</span><span>Modesta</span><span>IV</span><span>5×31</span><span>EV</span><span>252
+                                    At. Esp. / 252 PS</span></div>
+                            <div class="moves"><b class="type-electric">Rayo <span
+                                        class="type-tag">Eléctrico</span></b><b class="type-dragon">Pulso Dragón <span
+                                        class="type-tag">Dragón</span></b><b class="type-normal">Onda Trueno <span
+                                        class="type-tag">Normal</span></b><b class="type-fighting">Onda Certera <span
+                                        class="type-tag">Lucha</span></b></div>
+                            <p class="small">Un Eléctrico con buena cobertura. Onda Trueno ayuda a frenar a los Pokémon
+                                rápidos de la Liga.</p>
                         </div>
                     </div>
                     <div class="card">
-                        <div class="card-top ghost">
+                        <div class="card-top ground">
                             <img
-                                src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/356.png" />
+                                src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/330.png" />
                             <div>
-                                <h3>Dusclops</h3>
-                                <div class="role">Líder Fátima · Nv. 83</div>
+                                <h3>Flygon</h3>
+                                <div class="role">Atacante mixto / Tierra-Dragón</div>
                             </div>
                         </div>
                         <div class="card-body">
-                            <div class="stats">
-                                <span>Tipo</span><span>Fantasma</span><span>Objeto</span><span>No
-                                    especificado</span><span>Habilidad</span><span>Presión</span><span>Naturaleza</span><span>Serena</span><span>IV</span><span>5×31</span><span>EV</span><span>252
-                                    PS / 252 Def. Esp.</span>
-                            </div>
-                            <div class="moves">
-                                <b class="type-ghost">Bola Sombra <span class="type-tag">Fantasma</span>
-                                    <span class="src-tag">MT</span></b><b class="type-ice">Puño Hielo <span
-                                        class="type-tag">Hielo</span>
-                                    <span class="src-tag">MT</span></b>
-                            </div>
-                            <p class="small">
-                                Muy defensivo. Un atacante físico con Triturar o un atacante
-                                especial con Bola Sombra lo desgasta.
-                            </p>
-                        </div>
-                    </div>
-                    <div class="card">
-                        <div class="card-top dragon">
-                            <img
-                                src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/373.png" />
-                            <div>
-                                <h3>Salamence</h3>
-                                <div class="role">Líder Dracon · Nv. 84</div>
-                            </div>
-                        </div>
-                        <div class="card-body">
-                            <div class="stats">
-                                <span>Tipo</span><span>Dragón / Volador</span><span>Objeto</span><span>No
-                                    especificado</span><span>Habilidad</span><span>Intimidación</span><span>Naturaleza</span><span>Alegre</span><span>IV</span><span>5×31</span><span>EV</span><span>252
-                                    Ataque / 252 Vel.</span>
-                            </div>
-                            <div class="moves">
-                                <b class="type-dragon">Garra Dragón <span class="type-tag">Dragón</span>
-                                    <span class="src-tag">Nivel</span></b><b class="type-rock">Roca Afilada <span
-                                        class="type-tag">Roca</span>
-                                    <span class="src-tag">MT</span></b>
-                            </div>
-                            <p class="small">
-                                Rápido, pero un Volcarona con +1 de Velocidad lo supera. Un
-                                atacante con Ventisca lo debilita .
-                            </p>
+                            <div class="stats"><span>Objeto</span><span class="item-row">Vidaesfera /
+                                    Lupa</span><span>Habilidad</span><span>Levitación</span><span>Naturaleza</span><span>Alegre</span><span>IV</span><span>5×31</span><span>EV</span><span>252
+                                    Ataque / 252 Vel.</span></div>
+                            <div class="moves"><b class="type-ground">Terremoto <span
+                                        class="type-tag">Tierra</span></b><b class="type-dragon">Garra Dragón <span
+                                        class="type-tag">Dragón</span></b><b class="type-rock">Roca Afilada <span
+                                        class="type-tag">Roca</span></b><b class="type-fire">Lanzallamas <span
+                                        class="type-tag">Fuego</span></b></div>
+                            <p class="small">Su inmunidad a Eléctrico gracias a Levitación es muy útil. Roca Afilada y
+                                Terremoto cubren muchos tipos.</p>
                         </div>
                     </div>
                     <div class="card">
@@ -481,316 +332,594 @@
                                 src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/376.png" />
                             <div>
                                 <h3>Metagross</h3>
-                                <div class="role">Campeón Máximo · Nv. 85</div>
+                                <div class="role">Tanque / Atacante físico</div>
                             </div>
                         </div>
                         <div class="card-body">
-                            <div class="stats">
-                                <span>Tipo</span><span>Acero / Psíquico</span><span>Objeto</span><span>No
-                                    especificado</span><span>Habilidad</span><span>Cuerpo
+                            <div class="stats"><span>Objeto</span><span
+                                    class="item-row">Restos</span><span>Habilidad</span><span>Cuerpo
                                     Puro</span><span>Naturaleza</span><span>Firme</span><span>IV</span><span>5×31</span><span>EV</span><span>252
-                                    Ataque / 252 Vel.</span>
+                                    Ataque / 252 PS</span></div>
+                            <div class="moves"><b class="type-steel">Puño Meteoro <span
+                                        class="type-tag">Acero</span></b><b class="type-psychic">Psíquico <span
+                                        class="type-tag">Psíquico</span></b><b class="type-electric">Puño Trueno <span
+                                        class="type-tag">Eléctrico</span></b><b class="type-ground">Terremoto <span
+                                        class="type-tag">Tierra</span></b></div>
+                            <p class="small">Muy resistente y con buen ataque. Puño Trueno y Terremoto te dan cobertura
+                                contra Agua y Fuego.</p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-top grass">
+                            <img
+                                src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/407.png" />
+                            <div>
+                                <h3>Roserade</h3>
+                                <div class="role">Atacante especial / Soporte</div>
                             </div>
-                            <div class="moves">
-                                <b class="type-steel">Puño Meteoro <span class="type-tag">Acero</span>
-                                    <span class="src-tag">Nivel</span></b><b class="type-ground">Terremoto <span
-                                        class="type-tag">Tierra</span>
-                                    <span class="src-tag">MT</span></b>
+                        </div>
+                        <div class="card-body">
+                            <div class="stats"><span>Objeto</span><span class="item-row">Semilla
+                                    Milagro</span><span>Habilidad</span><span>Punto Tóxico / Cura
+                                    Natural</span><span>Naturaleza</span><span>Miedosa</span><span>IV</span><span>5×31</span><span>EV</span><span>252
+                                    At. Esp. / 252 Vel.</span></div>
+                            <div class="moves"><b class="type-grass">Energibola <span
+                                        class="type-tag">Planta</span></b><b class="type-poison">Puya Nociva <span
+                                        class="type-tag">Veneno</span></b><b class="type-normal">Trampa Rocas <span
+                                        class="type-tag">Roca</span></b><b class="type-grass">Espora <span
+                                        class="type-tag">Planta</span></b></div>
+                            <p class="small">Buena para desgastar y dormir. Trampa Rocas ayuda contra los Voladores de
+                                Lance.</p>
+                        </div>
+                    </div>
+                    <!-- NUEVOS -->
+                    <div class="card">
+                        <div class="card-top steel">
+                            <img
+                                src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/212.png" />
+                            <div>
+                                <h3>Scizor</h3>
+                                <div class="role">Atacante físico / Prioridad</div>
                             </div>
-                            <p class="small">
-                                Resiste Fuego. Tiene Terremoto que golpea a Pokémon
-                                terrestres. Usa Lucha o Tierra para debilitarlo .
-                            </p>
+                        </div>
+                        <div class="card-body">
+                            <div class="stats"><span>Objeto</span><span class="item-row">Cinta Elegida /
+                                    Restos</span><span>Habilidad</span><span>Experto</span><span>Naturaleza</span><span>Firme</span><span>IV</span><span>5×31</span><span>EV</span><span>252
+                                    Ataque / 252 PS</span></div>
+                            <div class="moves"><b class="type-steel">Puño Bala <span class="type-tag">Acero</span></b><b
+                                    class="type-bug">Ida y Vuelta <span class="type-tag">Bicho</span></b><b
+                                    class="type-fighting">A Bocajarro <span class="type-tag">Lucha</span></b><b
+                                    class="type-normal">Danza Espada <span class="type-tag">Normal</span></b></div>
+                            <p class="small">Puño Bala es un movimiento de prioridad que se beneficia de Experto. Es
+                                excelente para rematar rivales debilitados y su tipo Acero le da muchas resistencias
+                                [citation:3].</p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-top water">
+                            <img
+                                src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/130.png" />
+                            <div>
+                                <h3>Gyarados</h3>
+                                <div class="role">Atacante físico / Danza Dragón</div>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="stats"><span>Objeto</span><span class="item-row">Restos / Baya
+                                    Zidra</span><span>Habilidad</span><span>Intimidación</span><span>Naturaleza</span><span>Alegre</span><span>IV</span><span>5×31</span><span>EV</span><span>252
+                                    Ataque / 252 Vel.</span></div>
+                            <div class="moves"><b class="type-water">Cascada <span class="type-tag">Agua</span></b><b
+                                    class="type-dark">Triturar <span class="type-tag">Siniestro</span></b><b
+                                    class="type-ice">Rayo Hielo <span class="type-tag">Hielo</span></b><b
+                                    class="type-normal">Danza Dragón <span class="type-tag">Normal</span></b></div>
+                            <p class="small">Con Danza Dragón, puede barrer equipos enteros. Intimidación ayuda a
+                                aguantar golpes físicos. La comunidad lo menciona como una opción muy sólida para la
+                                historia [citation:3].</p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-top normal">
+                            <img
+                                src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/242.png" />
+                            <div>
+                                <h3>Blissey</h3>
+                                <div class="role">Muro especial / Soporte</div>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="stats"><span>Objeto</span><span
+                                    class="item-row">Restos</span><span>Habilidad</span><span>Cura
+                                    Natural</span><span>Naturaleza</span><span>Serena</span><span>IV</span><span>5×31</span><span>EV</span><span>252
+                                    PS / 252 Def. Esp.</span></div>
+                            <div class="moves"><b class="type-normal">Amortiguador <span
+                                        class="type-tag">Normal</span></b><b class="type-normal">Deseo <span
+                                        class="type-tag">Normal</span></b><b class="type-normal">Aromaterapia <span
+                                        class="type-tag">Planta</span></b><b class="type-normal">Protección <span
+                                        class="type-tag">Normal</span></b></div>
+                            <p class="small">El muro especial definitivo. Úsala para aguantar los ataques Psíquicos de
+                                Will o los Siniestros de Karen mientras curas a tu equipo [citation:3].</p>
                         </div>
                     </div>
                 </div>
             </div>
 
-            <!-- SINNOH -->
-            <div id="league-sinnoh" class="team-content">
-                <h3>Sinnoh · Nivel 80-85</h3>
+            <!-- HOENN: Counters recomendados -->
+            <div id="league-hoenn" class="team-content">
+                <h3>Hoenn · Equipo Counter (Nv. 50-55)</h3>
                 <div class="cards">
                     <div class="card">
-                        <div class="card-top bug">
+                        <div class="card-top ghost">
                             <img
-                                src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/416.png" />
+                                src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/94.png" />
                             <div>
-                                <h3>Vespiquen</h3>
-                                <div class="role">Líder Alecrán · Nv. 82</div>
+                                <h3>Gengar</h3>
+                                <div class="role">Atacante especial / Anti-Fantasma</div>
                             </div>
                         </div>
                         <div class="card-body">
-                            <div class="stats">
-                                <span>Tipo</span><span>Bicho / Volador</span><span>Objeto</span><span>No
-                                    especificado</span><span>Habilidad</span><span>Presión</span><span>Naturaleza</span><span>Osada</span><span>IV</span><span>5×31</span><span>EV</span><span>252
-                                    PS / 252 Def.</span>
+                            <div class="stats"><span>Objeto</span><span class="item-row">Gafas Elegidas / Bola
+                                    Luminosa</span><span>Habilidad</span><span>Cuerpo
+                                    Maldito</span><span>Naturaleza</span><span>Miedosa</span><span>IV</span><span>5×31</span><span>EV</span><span>252
+                                    At. Esp. / 252 Vel.</span></div>
+                            <div class="moves"><b class="type-ghost">Bola Sombra <span
+                                        class="type-tag">Fantasma</span></b><b class="type-poison">Puya Nociva <span
+                                        class="type-tag">Veneno</span></b><b class="type-electric">Rayo <span
+                                        class="type-tag">Eléctrico</span></b><b class="type-grass">Energibola <span
+                                        class="type-tag">Planta</span></b></div>
+                            <p class="small">La comunidad de PokeMMO lo recomienda como un "exterminador" para la Liga
+                                de Hoenn, especialmente contra el segundo miembro (Fátima, tipo Fantasma).</p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-top dark">
+                            <img
+                                src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/553.png" />
+                            <div>
+                                <h3>Krookodile</h3>
+                                <div class="role">Atacante físico / Siniestro-Tierra</div>
                             </div>
-                            <div class="moves">
-                                <b class="type-bug">Zumbido <span class="type-tag">Bicho</span>
-                                    <span class="src-tag">MT</span></b><b class="type-flying">Aire Afilado <span
-                                        class="type-tag">Volador</span>
-                                    <span class="src-tag">MT</span></b>
+                        </div>
+                        <div class="card-body">
+                            <div class="stats"><span>Objeto</span><span class="item-row">Cinta
+                                    Elegida</span><span>Habilidad</span><span>Autoestima
+                                    (Moxie)</span><span>Naturaleza</span><span>Alegre</span><span>IV</span><span>5×31</span><span>EV</span><span>252
+                                    Ataque / 252 Vel.</span></div>
+                            <div class="moves"><b class="type-dark">Triturar <span
+                                        class="type-tag">Siniestro</span></b><b class="type-ground">Terremoto <span
+                                        class="type-tag">Tierra</span></b><b class="type-rock">Roca Afilada <span
+                                        class="type-tag">Roca</span></b><b class="type-fighting">A Bocajarro <span
+                                        class="type-tag">Lucha</span></b></div>
+                            <p class="small">Con la habilidad Autoestima, cada KO aumenta su Ataque. Es una opción muy
+                                sólida para Hoenn.</p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-top fire">
+                            <img
+                                src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/229.png" />
+                            <div>
+                                <h3>Houndoom</h3>
+                                <div class="role">Atacante especial / Fuego-Siniestro</div>
                             </div>
-                            <p class="small">
-                                Débil a Roca, Fuego y Eléctrico. Un atacante de Fuego la
-                                elimina rápido.
+                        </div>
+                        <div class="card-body">
+                            <div class="stats"><span>Objeto</span><span class="item-row">Gafas
+                                    Elegidas</span><span>Habilidad</span><span>Absorbe Fuego /
+                                    Madrugar</span><span>Naturaleza</span><span>Miedosa</span><span>IV</span><span>5×31</span><span>EV</span><span>252
+                                    At. Esp. / 252 Vel.</span></div>
+                            <div class="moves"><b class="type-fire">Lanzallamas <span
+                                        class="type-tag">Fuego</span></b><b class="type-dark">Pulso Umbrío <span
+                                        class="type-tag">Siniestro</span></b><b class="type-poison">Puya Nociva <span
+                                        class="type-tag">Veneno</span></b><b class="type-normal">Maquinación <span
+                                        class="type-tag">Normal</span></b></div>
+                            <p class="small">También es una buena opción para el segundo miembro de la Liga de Hoenn. Su
+                                combinación Fuego/Siniestro es muy útil.</p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-top water">
+                            <img
+                                src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/121.png" />
+                            <div>
+                                <h3>Starmie</h3>
+                                <div class="role">Atacante especial / Cobertura</div>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="stats"><span>Objeto</span><span class="item-row">Restos / Gafas
+                                    Elegidas</span><span>Habilidad</span><span>Cura
+                                    Natural</span><span>Naturaleza</span><span>Miedosa</span><span>IV</span><span>5×31</span><span>EV</span><span>252
+                                    At. Esp. / 252 Vel.</span></div>
+                            <div class="moves"><b class="type-water">Surf <span class="type-tag">Agua</span></b><b
+                                    class="type-psychic">Psíquico <span class="type-tag">Psíquico</span></b><b
+                                    class="type-electric">Rayo <span class="type-tag">Eléctrico</span></b><b
+                                    class="type-ice">Rayo Hielo <span class="type-tag">Hielo</span></b></div>
+                            <p class="small">Sigue siendo un gran "carry" por su velocidad y cobertura. Es una opción
+                                segura para cualquier Liga.</p>
+                        </div>
+                    </div>
+                    <!-- NUEVOS -->
+                    <div class="card">
+                        <div class="card-top dark">
+                            <img
+                                src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/560.png" />
+                            <div>
+                                <h3>Scrafty</h3>
+                                <div class="role">Atacante físico / Anti-Siniestro</div>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="stats"><span>Objeto</span><span class="item-row">Restos / Baya
+                                    Zidra</span><span>Habilidad</span><span>Muda /
+                                    Intimidación</span><span>Naturaleza</span><span>Firme</span><span>IV</span><span>5×31</span><span>EV</span><span>252
+                                    Ataque / 252 PS</span></div>
+                            <div class="moves"><b class="type-fighting">Puño Drenaje <span
+                                        class="type-tag">Lucha</span></b><b class="type-dark">Triturar <span
+                                        class="type-tag">Siniestro</span></b><b class="type-normal">Danza Dragón <span
+                                        class="type-tag">Normal</span></b><b class="type-ice">Puño Hielo <span
+                                        class="type-tag">Hielo</span></b></div>
+                            <p class="small">Excelente contra los tipos Hielo, Siniestro y Fantasma de la Liga de Hoenn.
+                                Con Danza Dragón y Puño Drenaje, puede aguantar y curarse mientras barre [citation:9].
                             </p>
                         </div>
                     </div>
+                    <div class="card">
+                        <div class="card-top electric">
+                            <img
+                                src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/479.png" />
+                            <div>
+                                <h3>Rotom</h3>
+                                <div class="role">Atacante especial / Soporte</div>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="stats"><span>Objeto</span><span class="item-row">Restos / Pañuelo
+                                    Elegido</span><span>Habilidad</span><span>Levitación</span><span>Naturaleza</span><span>Miedosa</span><span>IV</span><span>5×31</span><span>EV</span><span>252
+                                    At. Esp. / 252 Vel.</span></div>
+                            <div class="moves"><b class="type-electric">Rayo <span
+                                        class="type-tag">Eléctrico</span></b><b class="type-ghost">Bola Sombra <span
+                                        class="type-tag">Fantasma</span></b><b class="type-normal">Truco <span
+                                        class="type-tag">Psíquico</span></b><b class="type-normal">Protección <span
+                                        class="type-tag">Normal</span></b></div>
+                            <p class="small">Con Truco, puedes intercambiar tu objeto por el del rival, a menudo
+                                bloqueándolo con un Pañuelo Elegido. Su tipo Fantasma le da inmunidad a los ataques
+                                Normales y Lucha [citation:9].</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SINNOH: Counters recomendados -->
+            <div id="league-sinnoh" class="team-content">
+                <h3>Sinnoh · Equipo Counter (Nv. 55-60)</h3>
+                <div class="cards">
+                    <div class="card">
+                        <div class="card-top ice">
+                            <img
+                                src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/473.png" />
+                            <div>
+                                <h3>Mamoswine</h3>
+                                <div class="role">Atacante físico / Hielo-Tierra</div>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="stats"><span>Objeto</span><span class="item-row">Nevermeltice / Cinta
+                                    Elegida</span><span>Habilidad</span><span>Gruesa
+                                    Capa</span><span>Naturaleza</span><span>Firme</span><span>IV</span><span>5×31</span><span>EV</span><span>252
+                                    Ataque / 252 Vel.</span></div>
+                            <div class="moves"><b class="type-ice">Carámbano <span class="type-tag">Hielo</span></b><b
+                                    class="type-ground">Terremoto <span class="type-tag">Tierra</span></b><b
+                                    class="type-ice">Canto Helado <span class="type-tag">Hielo</span></b><b
+                                    class="type-rock">Roca Afilada <span class="type-tag">Roca</span></b></div>
+                            <p class="small">La comunidad lo recomienda específicamente para vencer a Garchomp de
+                                Cynthia. Carámbano o Canto Helado lo eliminan rápido.</p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-top electric">
+                            <img
+                                src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/462.png" />
+                            <div>
+                                <h3>Magnezone</h3>
+                                <div class="role">Atacante especial / Eléctrico-Acero</div>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="stats"><span>Objeto</span><span class="item-row">Gafas
+                                    Elegidas</span><span>Habilidad</span><span>Imán</span><span>Naturaleza</span><span>Modesta</span><span>IV</span><span>5×31</span><span>EV</span><span>252
+                                    At. Esp. / 252 PS</span></div>
+                            <div class="moves"><b class="type-electric">Rayo <span
+                                        class="type-tag">Eléctrico</span></b><b class="type-steel">Esfera Aural <span
+                                        class="type-tag">Acero</span></b><b class="type-electric">Voltio Cruel <span
+                                        class="type-tag">Eléctrico</span></b><b class="type-normal">Onda Trueno <span
+                                        class="type-tag">Normal</span></b></div>
+                            <p class="small">Su combinación Eléctrico/Acero le da muchas resistencias. Es útil contra
+                                los equipos mixtos de Sinnoh.</p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-top fighting">
+                            <img
+                                src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/392.png" />
+                            <div>
+                                <h3>Infernape</h3>
+                                <div class="role">Atacante mixto / Fuego-Lucha</div>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="stats"><span>Objeto</span><span class="item-row">Vidaesfera / Banda
+                                    Focus</span><span>Habilidad</span><span>Mar
+                                    Llamas</span><span>Naturaleza</span><span>Ingenua /
+                                    Alegre</span><span>IV</span><span>5×31</span><span>EV</span><span>252 Ataque / 252
+                                    Vel. / 4 At. Esp.</span></div>
+                            <div class="moves"><b class="type-fighting">A Bocajarro <span
+                                        class="type-tag">Lucha</span></b><b class="type-fire">Lanzallamas <span
+                                        class="type-tag">Fuego</span></b><b class="type-rock">Roca Afilada <span
+                                        class="type-tag">Roca</span></b><b class="type-steel">Maquinación <span
+                                        class="type-tag">Acero</span></b></div>
+                            <p class="small">Un inicial excelente. Su cobertura Fuego/Lucha/Roca es muy buena para la
+                                Liga de Sinnoh [citation:5][citation:14].</p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-top grass">
+                            <img
+                                src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/407.png" />
+                            <div>
+                                <h3>Roserade</h3>
+                                <div class="role">Atacante especial / Soporte</div>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="stats"><span>Objeto</span><span class="item-row">Semilla
+                                    Milagro</span><span>Habilidad</span><span>Punto Tóxico / Cura
+                                    Natural</span><span>Naturaleza</span><span>Miedosa</span><span>IV</span><span>5×31</span><span>EV</span><span>252
+                                    At. Esp. / 252 Vel.</span></div>
+                            <div class="moves"><b class="type-grass">Energibola <span
+                                        class="type-tag">Planta</span></b><b class="type-poison">Puya Nociva <span
+                                        class="type-tag">Veneno</span></b><b class="type-normal">Trampa Rocas <span
+                                        class="type-tag">Roca</span></b><b class="type-grass">Espora <span
+                                        class="type-tag">Planta</span></b></div>
+                            <p class="small">Buena para desgastar y dormir. Trampa Rocas ayuda contra los Voladores
+                                [citation:5].</p>
+                        </div>
+                    </div>
+                    <!-- NUEVOS -->
                     <div class="card">
                         <div class="card-top ground">
                             <img
                                 src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/450.png" />
                             <div>
                                 <h3>Hippowdon</h3>
-                                <div class="role">Líder Gaia · Nv. 83</div>
+                                <div class="role">Tanque físico / Colmillo Hielo</div>
                             </div>
                         </div>
                         <div class="card-body">
-                            <div class="stats">
-                                <span>Tipo</span><span>Tierra</span><span>Objeto</span><span>No
-                                    especificado</span><span>Habilidad</span><span>Chorro
+                            <div class="stats"><span>Objeto</span><span class="item-row">Restos / Arena
+                                    Fina</span><span>Habilidad</span><span>Chorro
                                     Arena</span><span>Naturaleza</span><span>Firme</span><span>IV</span><span>5×31</span><span>EV</span><span>252
-                                    Ataque / 252 PS</span>
-                            </div>
-                            <div class="moves">
-                                <b class="type-ground">Terremoto <span class="type-tag">Tierra</span>
-                                    <span class="src-tag">MT</span></b><b class="type-rock">Roca Afilada <span
-                                        class="type-tag">Roca</span>
-                                    <span class="src-tag">MT</span></b>
-                            </div>
-                            <p class="small">
-                                Débil a Agua, Planta y Hielo. Un atacante de Agua con Surf lo
-                                debilita fácilmente.
+                                    Ataque / 252 PS</span></div>
+                            <div class="moves"><b class="type-ground">Terremoto <span
+                                        class="type-tag">Tierra</span></b><b class="type-ice">Colmillo Hielo <span
+                                        class="type-tag">Hielo</span></b><b class="type-rock">Roca Afilada <span
+                                        class="type-tag">Roca</span></b><b class="type-dark">Triturar <span
+                                        class="type-tag">Siniestro</span></b></div>
+                            <p class="small">La guía de Sinnoh lo menciona como una respuesta práctica para Garchomp de
+                                Cynthia gracias a Colmillo Hielo. Es un tanque muy resistente [citation:5][citation:14].
                             </p>
                         </div>
                     </div>
                     <div class="card">
-                        <div class="card-top fire">
+                        <div class="card-top electric">
                             <img
-                                src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/59.png" />
+                                src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/479.png" />
                             <div>
-                                <h3>Arcanine</h3>
-                                <div class="role">Líder Fausto · Nv. 83</div>
+                                <h3>Rotom</h3>
+                                <div class="role">Atacante especial / Cobertura</div>
                             </div>
                         </div>
                         <div class="card-body">
-                            <div class="stats">
-                                <span>Tipo</span><span>Fuego</span><span>Objeto</span><span>No
-                                    especificado</span><span>Habilidad</span><span>Intimidación</span><span>Naturaleza</span><span>Firme</span><span>IV</span><span>5×31</span><span>EV</span><span>252
-                                    Ataque / 252 Vel.</span>
-                            </div>
-                            <div class="moves">
-                                <b class="type-fire">Envite Ígneo <span class="type-tag">Fuego</span>
-                                    <span class="src-tag">Nivel</span></b><b class="type-normal">Velocidad Extrema <span
-                                        class="type-tag">Normal</span>
-                                    <span class="src-tag">Nivel</span></b>
-                            </div>
-                            <p class="small">
-                                Débil a Agua, Tierra y Roca. Un atacante de Agua con Surf lo
-                                elimina.
-                            </p>
-                        </div>
-                    </div>
-                    <div class="card">
-                        <div class="card-top psychic">
-                            <img
-                                src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/437.png" />
-                            <div>
-                                <h3>Bronzong</h3>
-                                <div class="role">Líder Luciano · Nv. 84</div>
-                            </div>
-                        </div>
-                        <div class="card-body">
-                            <div class="stats">
-                                <span>Tipo</span><span>Acero / Psíquico</span><span>Objeto</span><span>No
-                                    especificado</span><span>Habilidad</span><span>Levitación /
-                                    Filtro</span><span>Naturaleza</span><span>Osada</span><span>IV</span><span>5×31</span><span>EV</span><span>252
-                                    PS / 252 Def.</span>
-                            </div>
-                            <div class="moves">
-                                <b class="type-steel">Cabeza de Hierro <span class="type-tag">Acero</span>
-                                    <span class="src-tag">MT</span></b><b class="type-psychic">Psíquico <span
-                                        class="type-tag">Psíquico</span>
-                                    <span class="src-tag">MT</span></b>
-                            </div>
-                            <p class="small">
-                                Resiste Fuego. Con Levitación es inmune a Tierra. Usa Fuego o
-                                Siniestro para debilitarlo.
-                            </p>
-                        </div>
-                    </div>
-                    <div class="card">
-                        <div class="card-top dragon">
-                            <img
-                                src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/445.png" />
-                            <div>
-                                <h3>Garchomp</h3>
-                                <div class="role">Campeona Cynthia · Nv. 85</div>
-                            </div>
-                        </div>
-                        <div class="card-body">
-                            <div class="stats">
-                                <span>Tipo</span><span>Dragón / Tierra</span><span>Objeto</span><span>No
-                                    especificado</span><span>Habilidad</span><span>Velo
-                                    Arena</span><span>Naturaleza</span><span>Alegre</span><span>IV</span><span>5×31</span><span>EV</span><span>252
-                                    Ataque / 252 Vel.</span>
-                            </div>
-                            <div class="moves">
-                                <b class="type-dragon">Garra Dragón <span class="type-tag">Dragón</span>
-                                    <span class="src-tag">Nivel</span></b><b class="type-ground">Terremoto <span
-                                        class="type-tag">Tierra</span>
-                                    <span class="src-tag">MT</span></b>
-                            </div>
-                            <p class="small">
-                                Muy rápido y fuerte. Un atacante con Ventisca o Rayo Hielo lo
-                                debilita rápido.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- UNOVA -->
-            <div id="league-unova" class="team-content">
-                <h3>Teselia · Nivel 80-85</h3>
-                <div class="cards">
-                    <div class="card">
-                        <div class="card-top ghost">
-                            <img
-                                src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/563.png" />
-                            <div>
-                                <h3>Cofagrigus</h3>
-                                <div class="role">Líder Catleya · Nv. 82</div>
-                            </div>
-                        </div>
-                        <div class="card-body">
-                            <div class="stats">
-                                <span>Tipo</span><span>Fantasma</span><span>Objeto</span><span>No
-                                    especificado</span><span>Habilidad</span><span>Momia</span><span>Naturaleza</span><span>Serena</span><span>IV</span><span>5×31</span><span>EV</span><span>252
-                                    PS / 252 Def.</span>
-                            </div>
-                            <div class="moves">
-                                <b class="type-ghost">Bola Sombra <span class="type-tag">Fantasma</span>
-                                    <span class="src-tag">MT</span></b><b class="type-poison">Puya Nociva <span
-                                        class="type-tag">Veneno</span>
-                                    <span class="src-tag">MT</span></b>
-                            </div>
-                            <p class="small">
-                                Débil a Siniestro y Fantasma. Un atacante físico con Triturar
-                                lo elimina.
-                            </p>
-                        </div>
-                    </div>
-                    <div class="card">
-                        <div class="card-top fighting">
-                            <img
-                                src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/534.png" />
-                            <div>
-                                <h3>Conkeldurr</h3>
-                                <div class="role">Líder Lotto · Nv. 83</div>
-                            </div>
-                        </div>
-                        <div class="card-body">
-                            <div class="stats">
-                                <span>Tipo</span><span>Lucha</span><span>Objeto</span><span>No
-                                    especificado</span><span>Habilidad</span><span>Agallas /
-                                    Potencia</span><span>Naturaleza</span><span>Firme</span><span>IV</span><span>5×31</span><span>EV</span><span>252
-                                    Ataque / 252 PS</span>
-                            </div>
-                            <div class="moves">
-                                <b class="type-fighting">A Bocajarro <span class="type-tag">Lucha</span>
-                                    <span class="src-tag">Nivel</span></b><b class="type-rock">Roca Afilada <span
-                                        class="type-tag">Roca</span>
-                                    <span class="src-tag">MT</span></b>
-                            </div>
-                            <p class="small">
-                                Débil a Psíquico y Volador. Un atacante especial con Psíquico
-                                lo maneja.
+                            <div class="stats"><span>Objeto</span><span class="item-row">Gafas Elegidas /
+                                    Restos</span><span>Habilidad</span><span>Levitación</span><span>Naturaleza</span><span>Modesta</span><span>IV</span><span>5×31</span><span>EV</span><span>252
+                                    At. Esp. / 252 Vel.</span></div>
+                            <div class="moves"><b class="type-electric">Rayo <span
+                                        class="type-tag">Eléctrico</span></b><b class="type-ghost">Bola Sombra <span
+                                        class="type-tag">Fantasma</span></b><b class="type-water">Hidrobomba <span
+                                        class="type-tag">Agua</span></b><b class="type-ice">Ventisca <span
+                                        class="type-tag">Hielo</span></b></div>
+                            <p class="small">La guía de Sinnoh lo recomienda para Lucian (Psíquico) y como cobertura
+                                general. Su habilidad Levitación lo hace inmune a Terremoto [citation:5][citation:14].
                             </p>
                         </div>
                     </div>
                     <div class="card">
                         <div class="card-top dark">
                             <img
-                                src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/625.png" />
+                                src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/461.png" />
                             <div>
-                                <h3>Bisharp</h3>
-                                <div class="role">Líder Aya · Nv. 83</div>
+                                <h3>Weavile</h3>
+                                <div class="role">Atacante físico / Siniestro-Hielo</div>
                             </div>
                         </div>
                         <div class="card-body">
-                            <div class="stats">
-                                <span>Tipo</span><span>Siniestro / Acero</span><span>Objeto</span><span>No
-                                    especificado</span><span>Habilidad</span><span>Competitivo</span><span>Naturaleza</span><span>Firme</span><span>IV</span><span>5×31</span><span>EV</span><span>252
-                                    Ataque / 252 Vel.</span>
+                            <div class="stats"><span>Objeto</span><span class="item-row">Cinta Elegida /
+                                    Vidaesfera</span><span>Habilidad</span><span>Presión</span><span>Naturaleza</span><span>Alegre</span><span>IV</span><span>5×31</span><span>EV</span><span>252
+                                    Ataque / 252 Vel.</span></div>
+                            <div class="moves"><b class="type-dark">Tajo Umbrío <span
+                                        class="type-tag">Siniestro</span></b><b class="type-ice">Puño Hielo <span
+                                        class="type-tag">Hielo</span></b><b class="type-ice">Canto Helado <span
+                                        class="type-tag">Hielo</span></b><b class="type-fighting">A Bocajarro <span
+                                        class="type-tag">Lucha</span></b></div>
+                            <p class="small">La guía lo menciona como una opción para Lucian (Psíquico) y para Cynthia.
+                                Su combinación Siniestro/Hielo es muy ofensiva [citation:5][citation:14].</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TESELIA (UNOVA): Counters recomendados -->
+            <div id="league-unova" class="team-content">
+                <h3>Teselia · Equipo Counter (Nv. 48-52)</h3>
+                <div class="cards">
+                    <div class="card">
+                        <div class="card-top ground">
+                            <img
+                                src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/553.png" />
+                            <div>
+                                <h3>Krookodile</h3>
+                                <div class="role">Atacante físico / Siniestro-Tierra</div>
                             </div>
-                            <div class="moves">
-                                <b class="type-dark">Tajo Umbrío <span class="type-tag">Siniestro</span>
-                                    <span class="src-tag">Nivel</span></b><b class="type-steel">Cabeza de Hierro <span
-                                        class="type-tag">Acero</span>
-                                    <span class="src-tag">MT</span></b>
+                        </div>
+                        <div class="card-body">
+                            <div class="stats"><span>Objeto</span><span class="item-row">Cinta Elegida /
+                                    Restos</span><span>Habilidad</span><span>Autoestima
+                                    (Moxie)</span><span>Naturaleza</span><span>Alegre</span><span>IV</span><span>5×31</span><span>EV</span><span>252
+                                    Ataque / 252 Vel.</span></div>
+                            <div class="moves"><b class="type-dark">Triturar <span
+                                        class="type-tag">Siniestro</span></b><b class="type-ground">Terremoto <span
+                                        class="type-tag">Tierra</span></b><b class="type-rock">Roca Afilada <span
+                                        class="type-tag">Roca</span></b><b class="type-fighting">A Bocajarro <span
+                                        class="type-tag">Lucha</span></b></div>
+                            <p class="small">Un jugador de PokeMMO lo recomienda encarecidamente para Teselia: "te hará
+                                todo el trabajo". Su habilidad Autoestima lo hace muy peligroso.</p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-top electric">
+                            <img
+                                src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/479.png" />
+                            <div>
+                                <h3>Rotom-Refrigerador</h3>
+                                <div class="role">Atacante especial / Cobertura</div>
                             </div>
-                            <p class="small">
-                                Débil a Lucha, Tierra y Fuego. Un atacante de Lucha lo elimina
-                                rápido.
+                        </div>
+                        <div class="card-body">
+                            <div class="stats"><span>Objeto</span><span class="item-row">Gafas Elegidas /
+                                    Restos</span><span>Habilidad</span><span>Levitación</span><span>Naturaleza</span><span>Modesta</span><span>IV</span><span>5×31</span><span>EV</span><span>252
+                                    At. Esp. / 252 Vel.</span></div>
+                            <div class="moves"><b class="type-electric">Rayo <span
+                                        class="type-tag">Eléctrico</span></b><b class="type-ice">Ventisca <span
+                                        class="type-tag">Hielo</span></b><b class="type-ghost">Bola Sombra <span
+                                        class="type-tag">Fantasma</span></b><b class="type-normal">Dolor Divided <span
+                                        class="type-tag">Normal</span></b></div>
+                            <p class="small">Recomendado por la comunidad para la historia de Teselia. Su forma
+                                Refrigerador te da hielo para los Dragón y Volador.</p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-top fire">
+                            <img
+                                src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/257.png" />
+                            <div>
+                                <h3>Blaziken</h3>
+                                <div class="role">Atacante mixto / Fuego-Lucha</div>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="stats"><span>Objeto</span><span class="item-row">Vidaesfera / Banda
+                                    Focus</span><span>Habilidad</span><span>Mar Llamas /
+                                    Impulso</span><span>Naturaleza</span><span>Alegre</span><span>IV</span><span>5×31</span><span>EV</span><span>252
+                                    Ataque / 252 Vel.</span></div>
+                            <div class="moves"><b class="type-fighting">A Bocajarro <span
+                                        class="type-tag">Lucha</span></b><b class="type-fire">Envite Ígneo <span
+                                        class="type-tag">Fuego</span></b><b class="type-rock">Roca Afilada <span
+                                        class="type-tag">Roca</span></b><b class="type-normal">Protección <span
+                                        class="type-tag">Normal</span></b></div>
+                            <p class="small">La comunidad lo sugiere como inicial para Teselia. El tipo Fuego te sirve
+                                contra Metagross (Psíquico) y el Lucha contra los Siniestro/Normal.</p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-top normal">
+                            <img
+                                src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/18.png" />
+                            <div>
+                                <h3>Pidgeot</h3>
+                                <div class="role">Atacante físico / Volador</div>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="stats"><span>Objeto</span><span class="item-row">Cinta Elegida /
+                                    Restos</span><span>Habilidad</span><span>Vista Lince /
+                                    Tumbos</span><span>Naturaleza</span><span>Alegre</span><span>IV</span><span>5×31</span><span>EV</span><span>252
+                                    Ataque / 252 Vel.</span></div>
+                            <div class="moves"><b class="type-flying">Pájaro Osado <span
+                                        class="type-tag">Volador</span></b><b class="type-normal">Velocidad Extrema
+                                    <span class="type-tag">Normal</span></b><b class="type-fighting">A Bocajarro <span
+                                        class="type-tag">Lucha</span></b><b class="type-normal">Retribución <span
+                                        class="type-tag">Normal</span></b></div>
+                            <p class="small">Recomendado para los tipos Lucha de la Liga. Si se debilita, Krookodile es
+                                tu respaldo.</p>
+                        </div>
+                    </div>
+                    <!-- NUEVOS -->
+                    <div class="card">
+                        <div class="card-top ground">
+                            <img
+                                src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/530.png" />
+                            <div>
+                                <h3>Excadrill</h3>
+                                <div class="role">Atacante físico / Tierra-Acero</div>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="stats"><span>Objeto</span><span class="item-row">Cinta Elegida / Bola
+                                    Luminosa</span><span>Habilidad</span><span>Rompemoldes / Velo
+                                    Arena</span><span>Naturaleza</span><span>Alegre</span><span>IV</span><span>5×31</span><span>EV</span><span>252
+                                    Ataque / 252 Vel.</span></div>
+                            <div class="moves"><b class="type-ground">Terremoto <span
+                                        class="type-tag">Tierra</span></b><b class="type-steel">Cabeza de Hierro <span
+                                        class="type-tag">Acero</span></b><b class="type-rock">Roca Afilada <span
+                                        class="type-tag">Roca</span></b><b class="type-normal">Danza Espada <span
+                                        class="type-tag">Normal</span></b></div>
+                            <p class="small">La guía de Unova lo menciona como una opción de cobertura de Tierra,
+                                excelente contra los tipos Eléctrico, Roca y Acero que puedas encontrar [citation:10].
                             </p>
                         </div>
                     </div>
                     <div class="card">
-                        <div class="card-top psychic">
+                        <div class="card-top ghost">
                             <img
-                                src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/579.png" />
+                                src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/609.png" />
                             <div>
-                                <h3>Reuniclus</h3>
-                                <div class="role">Líder Urano · Nv. 84</div>
+                                <h3>Chandelure</h3>
+                                <div class="role">Atacante especial / Fuego-Fantasma</div>
                             </div>
                         </div>
                         <div class="card-body">
-                            <div class="stats">
-                                <span>Tipo</span><span>Psíquico</span><span>Objeto</span><span>No
-                                    especificado</span><span>Habilidad</span><span>Muro Mágico /
-                                    Regeneración</span><span>Naturaleza</span><span>Modesta</span><span>IV</span><span>5×31</span><span>EV</span><span>252
-                                    PS / 252 At. Esp.</span>
-                            </div>
-                            <div class="moves">
-                                <b class="type-psychic">Psíquico <span class="type-tag">Psíquico</span>
-                                    <span class="src-tag">MT</span></b><b class="type-fighting">Onda Certera <span
-                                        class="type-tag">Lucha</span>
-                                    <span class="src-tag">MT</span></b>
-                            </div>
-                            <p class="small">
-                                Muy lento pero resistente. Un atacante físico con Triturar o
-                                Tajo Umbrío lo desgasta.
-                            </p>
+                            <div class="stats"><span>Objeto</span><span class="item-row">Gafas Elegidas / Pañuelo
+                                    Elegido</span><span>Habilidad</span><span>Absorbe Fuego / Cuerpo
+                                    Llama</span><span>Naturaleza</span><span>Modesta</span><span>IV</span><span>5×31</span><span>EV</span><span>252
+                                    At. Esp. / 252 Vel.</span></div>
+                            <div class="moves"><b class="type-fire">Llamarada <span class="type-tag">Fuego</span></b><b
+                                    class="type-ghost">Bola Sombra <span class="type-tag">Fantasma</span></b><b
+                                    class="type-grass">Energibola <span class="type-tag">Planta</span></b><b
+                                    class="type-psychic">Psíquico <span class="type-tag">Psíquico</span></b></div>
+                            <p class="small">La guía de Unova lo recomienda como un atacante especial flexible para el
+                                juego tardío. Su combinación Fuego/Fantasma es muy ofensiva [citation:10].</p>
                         </div>
                     </div>
                     <div class="card">
-                        <div class="card-top dragon">
+                        <div class="card-top dark">
                             <img
-                                src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/643.png" />
+                                src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/560.png" />
                             <div>
-                                <h3>Reshiram</h3>
-                                <div class="role">Campeón N · Nv. 85</div>
+                                <h3>Scrafty</h3>
+                                <div class="role">Atacante físico / Lucha-Siniestro</div>
                             </div>
                         </div>
                         <div class="card-body">
-                            <div class="stats">
-                                <span>Tipo</span><span>Dragón / Fuego</span><span>Objeto</span><span>No
-                                    especificado</span><span>Habilidad</span><span>Chispa
-                                    Turbina</span><span>Naturaleza</span><span>Modesta</span><span>IV</span><span>5×31</span><span>EV</span><span>252
-                                    At. Esp. / 252 Vel.</span>
-                            </div>
-                            <div class="moves">
-                                <b class="type-dragon">Cometa Draco <span class="type-tag">Dragón</span>
-                                    <span class="src-tag">MT</span></b><b class="type-fire">Llamarada <span
-                                        class="type-tag">Fuego</span>
-                                    <span class="src-tag">MT</span></b>
-                            </div>
-                            <p class="small">
-                                Recibe mucho daño de Tierra y Roca. Un atacante físico con
-                                Terremoto o Roca Afilada lo debilita.
-                            </p>
+                            <div class="stats"><span>Objeto</span><span class="item-row">Restos / Baya
+                                    Zidra</span><span>Habilidad</span><span>Muda /
+                                    Intimidación</span><span>Naturaleza</span><span>Firme</span><span>IV</span><span>5×31</span><span>EV</span><span>252
+                                    Ataque / 252 PS</span></div>
+                            <div class="moves"><b class="type-fighting">Puño Drenaje <span
+                                        class="type-tag">Lucha</span></b><b class="type-dark">Triturar <span
+                                        class="type-tag">Siniestro</span></b><b class="type-normal">Danza Dragón <span
+                                        class="type-tag">Normal</span></b><b class="type-ice">Puño Hielo <span
+                                        class="type-tag">Hielo</span></b></div>
+                            <p class="small">La guía de Unova lo menciona como una opción de cobertura de Lucha, útil
+                                contra los tipos Normal, Siniestro, Roca y Hielo del juego tardío [citation:10].</p>
                         </div>
                     </div>
                 </div>
@@ -1399,155 +1528,390 @@
                 </div>
             </div>
 
-            <details open>
+            <details open class="route-accordion">
                 <summary>Ruta optimizada de gimnasios · orden de viaje</summary>
                 <div class="detail">
-                    <p class="small">
-                        Transcripción resumida de la ruta speedrun de PikaMMO (válida para
-                        el equipo base).
+                    <p class="small">Ruta speedrun de PikaMMO. Los tipos de cada líder se indican al lado del nombre.
                     </p>
-                    <h3>Hoenn · 7 gimnasios</h3>
-                    <div class="route">
-                        <article>
-                            <strong>1. Algaria</strong>Typhlosion Estallido + Blastoise
-                            Salpicar.
-                        </article>
-                        <article>
-                            <strong>2. Malvalona</strong>Garchomp Terremoto + Aerodactyl
-                            Avalancha.
-                        </article>
-                        <article>
-                            <strong>3. Lavacalda</strong>Garchomp + Aerodactyl.
-                        </article>
-                        <article>
-                            <strong>4. Férrica</strong>Garchomp + Aerodactyl.
-                        </article>
-                        <article>
-                            <strong>5. Petalia</strong>Garchomp + Togekiss Vozarrón.
-                        </article>
-                        <article>
-                            <strong>6. Pueblo Azuliza</strong>Blastoise Salpicar + Togekiss
-                            Vozarrón.
-                        </article>
-                        <article>
-                            <strong>7. Arborada</strong>Vanilluxe Ventisca + Aerodactyl
-                            Avalancha.
-                        </article>
-                    </div>
-                    <h3>Sinnoh · primera parte · 3 gimnasios</h3>
-                    <div class="route">
-                        <article>
-                            <strong>1. Vetusta</strong>Typhlosion Estallido + Togekiss
-                            Vozarrón.
-                        </article>
-                        <article>
-                            <strong>2. Corazón</strong>Togekiss Aire Afilado + Vanilluxe
-                            Ventisca.
-                        </article>
-                        <article>
-                            <strong>3. Pirita</strong>Aerodactyl Avalancha/Protección +
-                            Garchomp Terremoto.
-                        </article>
-                    </div>
-                    <h3>Kanto · 7 gimnasios</h3>
-                    <div class="route">
-                        <article>
-                            <strong>1. Carmín</strong>Aerodactyl Avalancha + Garchomp
-                            Terremoto.
-                        </article>
-                        <article>
-                            <strong>2. Azulona</strong>Togekiss Vozarrón + Typhlosion
-                            Estallido.
-                        </article>
-                        <article>
-                            <strong>3. Isla Canela</strong>Aerodactyl + Blastoise Salpicar.
-                        </article>
-                        <article>
-                            <strong>4. Plateada</strong>Garchomp + Aerodactyl.
-                        </article>
-                        <article>
-                            <strong>5. Azafrán</strong>Typhlosion + Aerodactyl.
-                        </article>
-                        <article>
-                            <strong>6. Fucsia</strong>Typhlosion + Blastoise.
-                        </article>
-                        <article>
-                            <strong>7. Celeste</strong>Blastoise + Aerodactyl.
-                        </article>
-                    </div>
-                    <h3>Teselia · 8 gimnasios + Morimoto</h3>
-                    <div class="route">
-                        <article>
-                            <strong>1. Porcelana</strong>Aerodactyl Avalancha/Protección +
-                            Typhlosion Estallido.
-                        </article>
-                        <article>
-                            <strong>2. Gres</strong>Fuego: Aero + Blastoise. Planta:
-                            Togekiss + Vanilluxe. Agua: Togekiss + Typhlosion.
-                        </article>
-                        <article>
-                            <strong>3. Mayólica</strong>Togekiss + Typhlosion.
-                        </article>
-                        <article>
-                            <strong>4. Ciudad Caolín</strong>Typhlosion + Vanilluxe.
-                        </article>
-                        <article>
-                            <strong>5. Nacrene</strong>Typhlosion + Aerodactyl.
-                        </article>
-                        <article>
-                            <strong>6. Fayenza</strong>Blastoise + Togekiss.
-                        </article>
-                        <article>
-                            <strong>7. Ciudad Loza</strong>Vanilluxe + Aerodactyl.
-                        </article>
-                        <article>
-                            <strong>8. Ciudad Teja</strong>Typhlosion + Aerodactyl.
-                        </article>
-                    </div>
-                    <h3>Johto · 8 gimnasios</h3>
-                    <div class="route">
-                        <article>
-                            <strong>1. Malva</strong>Vanilluxe + Aerodactyl.
-                        </article>
-                        <article>
-                            <strong>2. Iris</strong>Togekiss Aire Afilado + Vanilluxe
-                            Ventisca.
-                        </article>
-                        <article>
-                            <strong>3. Olivo</strong>Typhlosion + Blastoise.
-                        </article>
-                        <article>
-                            <strong>4. Orquídea</strong>Garchomp + Togekiss.
-                        </article>
-                        <article>
-                            <strong>5. Trigal</strong>Vanilluxe + Typhlosion.
-                        </article>
-                        <article>
-                            <strong>6. Azalea</strong>Typhlosion + Togekiss.
-                        </article>
-                        <article>
-                            <strong>7. Caoba</strong>Typhlosion + Aerodactyl.
-                        </article>
-                        <article>
-                            <strong>8. Endrino</strong>Typhlosion + Togekiss.
-                        </article>
-                    </div>
-                    <h3>Sinnoh · segunda parte · 5 gimnasios</h3>
-                    <div class="route">
-                        <article><strong>1. Canal</strong>Aerodactyl + Garchomp.</article>
-                        <article>
-                            <strong>2. Pastoria</strong>Typhlosion + Togekiss.
-                        </article>
-                        <article>
-                            <strong>3. Marina</strong>Typhlosion + Aerodactyl.
-                        </article>
-                        <article>
-                            <strong>4. Rocavelo</strong>Typhlosion + Aerodactyl.
-                        </article>
-                        <article>
-                            <strong>5. Puntaneva</strong>Aerodactyl + Typhlosion.
-                        </article>
-                    </div>
+
+                    <!-- HOENN -->
+                    <details open class="region-accordion">
+                        <summary>
+                            <span class="region-title">🏝️ Hoenn <span class="region-count">(7)</span></span>
+                            <span class="region-range">1-7</span>
+                        </summary>
+                        <div class="route-grid">
+                            <div class="route-card">
+                                <div class="route-header">
+                                    <span class="route-number">1</span>
+                                    <h4>Algaria</h4>
+                                    <span class="type-badge type-water">Agua</span>
+                                </div>
+                                <p class="route-strategy">Typhlosion Estallido + Blastoise Salpicar.</p>
+                            </div>
+                            <div class="route-card">
+                                <div class="route-header">
+                                    <span class="route-number">2</span>
+                                    <h4>Malvalona</h4>
+                                    <span class="type-badge type-electric">Eléctrico</span>
+                                </div>
+                                <p class="route-strategy">Garchomp Terremoto + Aerodactyl Avalancha.</p>
+                            </div>
+                            <div class="route-card">
+                                <div class="route-header">
+                                    <span class="route-number">3</span>
+                                    <h4>Lavacalda</h4>
+                                    <span class="type-badge type-fire">Fuego</span>
+                                </div>
+                                <p class="route-strategy">Garchomp + Aerodactyl.</p>
+                            </div>
+                            <div class="route-card">
+                                <div class="route-header">
+                                    <span class="route-number">4</span>
+                                    <h4>Férrica</h4>
+                                    <span class="type-badge type-rock">Roca</span>
+                                </div>
+                                <p class="route-strategy">Garchomp + Aerodactyl.</p>
+                            </div>
+                            <div class="route-card">
+                                <div class="route-header">
+                                    <span class="route-number">5</span>
+                                    <h4>Petalia</h4>
+                                    <span class="type-badge type-normal">Normal</span>
+                                </div>
+                                <p class="route-strategy">Garchomp + Togekiss Vozarrón.</p>
+                            </div>
+                            <div class="route-card">
+                                <div class="route-header">
+                                    <span class="route-number">6</span>
+                                    <h4>Pueblo Azuliza</h4>
+                                    <span class="type-badge type-fighting">Lucha</span>
+                                </div>
+                                <p class="route-strategy">Blastoise Salpicar + Togekiss Vozarrón.</p>
+                            </div>
+                            <div class="route-card">
+                                <div class="route-header">
+                                    <span class="route-number">7</span>
+                                    <h4>Arborada</h4>
+                                    <span class="type-badge type-flying">Volador</span>
+                                </div>
+                                <p class="route-strategy">Vanilluxe Ventisca + Aerodactyl Avalancha.</p>
+                            </div>
+                        </div>
+                    </details>
+
+                    <!-- SINNOH · PRIMERA PARTE -->
+                    <details class="region-accordion">
+                        <summary>
+                            <span class="region-title">⛰️ Sinnoh · Primera Parte <span
+                                    class="region-count">(3)</span></span>
+                            <span class="region-range">8-10</span>
+                        </summary>
+                        <div class="route-grid">
+                            <div class="route-card">
+                                <div class="route-header">
+                                    <span class="route-number">8</span>
+                                    <h4>Vetusta</h4>
+                                    <span class="type-badge type-grass">Planta</span>
+                                </div>
+                                <p class="route-strategy">Typhlosion Estallido + Togekiss Vozarrón.</p>
+                            </div>
+                            <div class="route-card">
+                                <div class="route-header">
+                                    <span class="route-number">9</span>
+                                    <h4>Corazón</h4>
+                                    <span class="type-badge type-ghost">Fantasma</span>
+                                </div>
+                                <p class="route-strategy">Togekiss Aire Afilado + Vanilluxe Ventisca.</p>
+                            </div>
+                            <div class="route-card">
+                                <div class="route-header">
+                                    <span class="route-number">10</span>
+                                    <h4>Pirita</h4>
+                                    <span class="type-badge type-rock">Roca</span>
+                                </div>
+                                <p class="route-strategy">Aerodactyl Avalancha/Protección + Garchomp Terremoto.</p>
+                            </div>
+                        </div>
+                    </details>
+
+                    <!-- KANTO -->
+                    <details class="region-accordion">
+                        <summary>
+                            <span class="region-title">🌸 Kanto <span class="region-count">(7)</span></span>
+                            <span class="region-range">11-17</span>
+                        </summary>
+                        <div class="route-grid">
+                            <div class="route-card">
+                                <div class="route-header">
+                                    <span class="route-number">11</span>
+                                    <h4>Carmín</h4>
+                                    <span class="type-badge type-electric">Eléctrico</span>
+                                </div>
+                                <p class="route-strategy">Aerodactyl Avalancha + Garchomp Terremoto.</p>
+                            </div>
+                            <div class="route-card">
+                                <div class="route-header">
+                                    <span class="route-number">12</span>
+                                    <h4>Azulona</h4>
+                                    <span class="type-badge type-grass">Planta</span>
+                                </div>
+                                <p class="route-strategy">Togekiss Vozarrón + Typhlosion Estallido.</p>
+                            </div>
+                            <div class="route-card">
+                                <div class="route-header">
+                                    <span class="route-number">13</span>
+                                    <h4>Isla Canela</h4>
+                                    <span class="type-badge type-fire">Fuego</span>
+                                </div>
+                                <p class="route-strategy">Aerodactyl + Blastoise Salpicar.</p>
+                            </div>
+                            <div class="route-card">
+                                <div class="route-header">
+                                    <span class="route-number">14</span>
+                                    <h4>Plateada</h4>
+                                    <span class="type-badge type-rock">Roca</span>
+                                </div>
+                                <p class="route-strategy">Garchomp + Aerodactyl.</p>
+                            </div>
+                            <div class="route-card">
+                                <div class="route-header">
+                                    <span class="route-number">15</span>
+                                    <h4>Azafrán</h4>
+                                    <span class="type-badge type-psychic">Psíquico</span>
+                                </div>
+                                <p class="route-strategy">Typhlosion + Aerodactyl.</p>
+                            </div>
+                            <div class="route-card">
+                                <div class="route-header">
+                                    <span class="route-number">16</span>
+                                    <h4>Fucsia</h4>
+                                    <span class="type-badge type-poison">Veneno</span>
+                                </div>
+                                <p class="route-strategy">Typhlosion + Blastoise.</p>
+                            </div>
+                            <div class="route-card">
+                                <div class="route-header">
+                                    <span class="route-number">17</span>
+                                    <h4>Celeste</h4>
+                                    <span class="type-badge type-water">Agua</span>
+                                </div>
+                                <p class="route-strategy">Blastoise + Aerodactyl.</p>
+                            </div>
+                        </div>
+                    </details>
+
+                    <!-- TESELIA -->
+                    <details class="region-accordion">
+                        <summary>
+                            <span class="region-title">🏙️ Teselia <span class="region-count">(8 +
+                                    Morimoto)</span></span>
+                            <span class="region-range">18-26</span>
+                        </summary>
+                        <div class="route-grid">
+                            <div class="route-card">
+                                <div class="route-header">
+                                    <span class="route-number">18</span>
+                                    <h4>Porcelana</h4>
+                                    <span class="type-badge type-bug">Bicho</span>
+                                </div>
+                                <p class="route-strategy">Aerodactyl Avalancha/Protección + Typhlosion Estallido.</p>
+                            </div>
+                            <div class="route-card">
+                                <div class="route-header">
+                                    <span class="route-number">19</span>
+                                    <h4>Gres</h4>
+                                    <span class="type-badge type-fire">Fuego</span>
+                                    <span class="type-badge type-grass">Planta</span>
+                                    <span class="type-badge type-water">Agua</span>
+                                </div>
+                                <p class="route-strategy">Fuego: Aero + Blastoise. Planta: Togekiss + Vanilluxe. Agua:
+                                    Togekiss + Typhlosion.</p>
+                            </div>
+                            <div class="route-card">
+                                <div class="route-header">
+                                    <span class="route-number">20</span>
+                                    <h4>Mayólica</h4>
+                                    <span class="type-badge type-electric">Eléctrico</span>
+                                </div>
+                                <p class="route-strategy">Togekiss + Typhlosion.</p>
+                            </div>
+                            <div class="route-card">
+                                <div class="route-header">
+                                    <span class="route-number">21</span>
+                                    <h4>Ciudad Caolín</h4>
+                                    <span class="type-badge type-dragon">Dragón</span>
+                                </div>
+                                <p class="route-strategy">Typhlosion + Vanilluxe.</p>
+                            </div>
+                            <div class="route-card">
+                                <div class="route-header">
+                                    <span class="route-number">22</span>
+                                    <h4>Nacrene</h4>
+                                    <span class="type-badge type-normal">Normal</span>
+                                </div>
+                                <p class="route-strategy">Typhlosion + Aerodactyl.</p>
+                            </div>
+                            <div class="route-card">
+                                <div class="route-header">
+                                    <span class="route-number">23</span>
+                                    <h4>Fayenza</h4>
+                                    <span class="type-badge type-bug">Bicho</span>
+                                </div>
+                                <p class="route-strategy">Blastoise + Togekiss.</p>
+                            </div>
+                            <div class="route-card">
+                                <div class="route-header">
+                                    <span class="route-number">24</span>
+                                    <h4>Ciudad Loza</h4>
+                                    <span class="type-badge type-flying">Volador</span>
+                                </div>
+                                <p class="route-strategy">Vanilluxe + Aerodactyl.</p>
+                            </div>
+                            <div class="route-card">
+                                <div class="route-header">
+                                    <span class="route-number">25</span>
+                                    <h4>Ciudad Teja</h4>
+                                    <span class="type-badge type-ice">Hielo</span>
+                                </div>
+                                <p class="route-strategy">Typhlosion + Aerodactyl.</p>
+                            </div>
+                            <div class="route-card">
+                                <div class="route-header">
+                                    <span class="route-number">26</span>
+                                    <h4>Morimoto</h4>
+                                    <span class="type-badge type-normal">Normal</span>
+                                </div>
+                                <p class="route-strategy">Garchomp Terremoto.</p>
+                            </div>
+                        </div>
+                    </details>
+
+                    <!-- JOHTO -->
+                    <details class="region-accordion">
+                        <summary>
+                            <span class="region-title">🌳 Johto <span class="region-count">(8)</span></span>
+                            <span class="region-range">27-34</span>
+                        </summary>
+                        <div class="route-grid">
+                            <div class="route-card">
+                                <div class="route-header">
+                                    <span class="route-number">27</span>
+                                    <h4>Malva</h4>
+                                    <span class="type-badge type-flying">Volador</span>
+                                </div>
+                                <p class="route-strategy">Vanilluxe + Aerodactyl.</p>
+                            </div>
+                            <div class="route-card">
+                                <div class="route-header">
+                                    <span class="route-number">28</span>
+                                    <h4>Iris</h4>
+                                    <span class="type-badge type-bug">Bicho</span>
+                                </div>
+                                <p class="route-strategy">Togekiss Aire Afilado + Vanilluxe Ventisca.</p>
+                            </div>
+                            <div class="route-card">
+                                <div class="route-header">
+                                    <span class="route-number">29</span>
+                                    <h4>Olivo</h4>
+                                    <span class="type-badge type-steel">Acero</span>
+                                </div>
+                                <p class="route-strategy">Typhlosion + Blastoise.</p>
+                            </div>
+                            <div class="route-card">
+                                <div class="route-header">
+                                    <span class="route-number">30</span>
+                                    <h4>Orquídea</h4>
+                                    <span class="type-badge type-fighting">Lucha</span>
+                                </div>
+                                <p class="route-strategy">Garchomp + Togekiss.</p>
+                            </div>
+                            <div class="route-card">
+                                <div class="route-header">
+                                    <span class="route-number">31</span>
+                                    <h4>Trigal</h4>
+                                    <span class="type-badge type-normal">Normal</span>
+                                </div>
+                                <p class="route-strategy">Vanilluxe + Typhlosion.</p>
+                            </div>
+                            <div class="route-card">
+                                <div class="route-header">
+                                    <span class="route-number">32</span>
+                                    <h4>Azalea</h4>
+                                    <span class="type-badge type-bug">Bicho</span>
+                                </div>
+                                <p class="route-strategy">Typhlosion + Togekiss.</p>
+                            </div>
+                            <div class="route-card">
+                                <div class="route-header">
+                                    <span class="route-number">33</span>
+                                    <h4>Caoba</h4>
+                                    <span class="type-badge type-ice">Hielo</span>
+                                </div>
+                                <p class="route-strategy">Typhlosion + Aerodactyl.</p>
+                            </div>
+                            <div class="route-card">
+                                <div class="route-header">
+                                    <span class="route-number">34</span>
+                                    <h4>Endrino</h4>
+                                    <span class="type-badge type-dragon">Dragón</span>
+                                </div>
+                                <p class="route-strategy">Typhlosion + Togekiss.</p>
+                            </div>
+                        </div>
+                    </details>
+
+                    <!-- SINNOH · SEGUNDA PARTE -->
+                    <details class="region-accordion">
+                        <summary>
+                            <span class="region-title">⛰️ Sinnoh · Segunda Parte <span
+                                    class="region-count">(5)</span></span>
+                            <span class="region-range">35-39</span>
+                        </summary>
+                        <div class="route-grid">
+                            <div class="route-card">
+                                <div class="route-header">
+                                    <span class="route-number">35</span>
+                                    <h4>Canal</h4>
+                                    <span class="type-badge type-steel">Acero</span>
+                                </div>
+                                <p class="route-strategy">Aerodactyl + Garchomp.</p>
+                            </div>
+                            <div class="route-card">
+                                <div class="route-header">
+                                    <span class="route-number">36</span>
+                                    <h4>Pastoria</h4>
+                                    <span class="type-badge type-water">Agua</span>
+                                </div>
+                                <p class="route-strategy">Typhlosion + Togekiss.</p>
+                            </div>
+                            <div class="route-card">
+                                <div class="route-header">
+                                    <span class="route-number">37</span>
+                                    <h4>Marina</h4>
+                                    <span class="type-badge type-electric">Eléctrico</span>
+                                </div>
+                                <p class="route-strategy">Typhlosion + Aerodactyl.</p>
+                            </div>
+                            <div class="route-card">
+                                <div class="route-header">
+                                    <span class="route-number">38</span>
+                                    <h4>Rocavelo</h4>
+                                    <span class="type-badge type-fighting">Lucha</span>
+                                </div>
+                                <p class="route-strategy">Typhlosion + Aerodactyl.</p>
+                            </div>
+                            <div class="route-card">
+                                <div class="route-header">
+                                    <span class="route-number">39</span>
+                                    <h4>Puntaneva</h4>
+                                    <span class="type-badge type-ice">Hielo</span>
+                                </div>
+                                <p class="route-strategy">Aerodactyl + Typhlosion.</p>
+                            </div>
+                        </div>
+                    </details>
+
                 </div>
             </details>
             <details>
@@ -3805,6 +4169,139 @@
                     </div>
                 </div>
             </div>
+
+                        <!-- NUEVA SECCIÓN: EQUIPOS COMPLETOS -->
+            <h3 style="color:#ffc97a; border-bottom:1px solid #6a4a1a; padding-bottom:8px; margin-top:30px;">Equipos Completos para Competitivo (VGC / Dobles)</h3>
+            <p class="small" style="margin-bottom:15px;">Estos equipos están pensados para el formato de Dobles (VGC), que es el más común en PokeMMO. Cada uno tiene una estrategia definida. Los costes son aproximados y pueden variar.</p>
+
+            <!-- EQUIPO 1: LLUVIA -->
+            <details open style="background:#101820; border:1px solid var(--line); border-radius:12px; margin-bottom:12px; overflow:hidden;">
+                <summary style="background:#1a2533; padding:14px 18px; font-weight:700; color:var(--text); border-left:4px solid #59a8ff; cursor:pointer;">
+                    🌧️ Equipo Lluvia (Rain) · Politoed + Kingdra
+                </summary>
+                <div style="padding:16px;">
+                    <p class="small" style="margin-top:0; margin-bottom:12px;"><strong>Estrategia:</strong> Politoed activa la lluvia con Llovizna. Kingdra con Nado Rápido duplica su Velocidad y barre con Hidrobomba. Hydreigon y Dragonite aprovechan para atacar sin descanso. Electabuzz redirige ataques con Señuelo y controla la velocidad con Electrored.</p>
+                    <div class="cards" style="grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));">
+                        <div class="card" style="background:#18212d;">
+                            <div class="card-top water"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/186.png"><div><h3>Politoed</h3><div class="role">Clima / Soporte</div></div></div>
+                            <div class="card-body"><div class="stats"><span>Habilidad</span><span>Llovizna</span><span>Objeto</span><span>Restos / Baya Zidra</span><span>Naturaleza</span><span>Modesta</span></div><div class="moves"><b class="type-water">Hidrobomba <span class="type-tag">Agua</span></b><b class="type-ice">Ventisca <span class="type-tag">Hielo</span></b><b class="type-normal">Protección <span class="type-tag">Normal</span></b><b class="type-fighting">Onda Certera <span class="type-tag">Lucha</span></b></div></div>
+                        </div>
+                        <div class="card" style="background:#18212d;">
+                            <div class="card-top water"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/230.png"><div><h3>Kingdra</h3><div class="role">Sweeper especial</div></div></div>
+                            <div class="card-body"><div class="stats"><span>Habilidad</span><span>Nado Rápido</span><span>Objeto</span><span>Gafas Elegidas / Vidaesfera</span><span>Naturaleza</span><span>Modesta</span></div><div class="moves"><b class="type-water">Hidrobomba <span class="type-tag">Agua</span></b><b class="type-dragon">Cometa Draco <span class="type-tag">Dragón</span></b><b class="type-ice">Rayo Hielo <span class="type-tag">Hielo</span></b><b class="type-normal">Protección <span class="type-tag">Normal</span></b></div></div>
+                        </div>
+                        <div class="card" style="background:#18212d;">
+                            <div class="card-top dark"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/635.png"><div><h3>Hydreigon</h3><div class="role">Atacante especial</div></div></div>
+                            <div class="card-body"><div class="stats"><span>Habilidad</span><span>Levitación</span><span>Objeto</span><span>Gafas Elegidas / Restos</span><span>Naturaleza</span><span>Miedosa</span></div><div class="moves"><b class="type-dragon">Pulso Dragón <span class="type-tag">Dragón</span></b><b class="type-dark">Pulso Umbrío <span class="type-tag">Siniestro</span></b><b class="type-fire">Onda Ígnea <span class="type-tag">Fuego</span></b><b class="type-normal">Protección <span class="type-tag">Normal</span></b></div></div>
+                        </div>
+                        <div class="card" style="background:#18212d;">
+                            <div class="card-top dragon"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/149.png"><div><h3>Dragonite</h3><div class="role">Atacante físico</div></div></div>
+                            <div class="card-body"><div class="stats"><span>Habilidad</span><span>Multiescama</span><span>Objeto</span><span>Cinta Elegida / Restos</span><span>Naturaleza</span><span>Firme</span></div><div class="moves"><b class="type-dragon">Garra Dragón <span class="type-tag">Dragón</span></b><b class="type-ground">Terremoto <span class="type-tag">Tierra</span></b><b class="type-fighting">Patada Baja <span class="type-tag">Lucha</span></b><b class="type-normal">Velocidad Extrema <span class="type-tag">Normal</span></b></div></div>
+                        </div>
+                        <div class="card" style="background:#18212d;">
+                            <div class="card-top electric"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/125.png"><div><h3>Electabuzz</h3><div class="role">Redirección / Soporte</div></div></div>
+                            <div class="card-body"><div class="stats"><span>Habilidad</span><span>Espíritu Vital</span><span>Objeto</span><span>Mineral Evol</span><span>Naturaleza</span><span>Osada</span></div><div class="moves"><b class="type-normal">Señuelo <span class="type-tag">Normal</span></b><b class="type-electric">Electrored <span class="type-tag">Eléctrico</span></b><b class="type-normal">Protección <span class="type-tag">Normal</span></b><b class="type-dark">Mofa <span class="type-tag">Siniestro</span></b></div></div>
+                        </div>
+                    </div>
+                    <p class="small" style="margin-bottom:0;"><strong>Coste estimado:</strong> ~1.95m (basado en precios de GTL de marzo 2026) [citation:1].</p>
+                </div>
+            </details>
+
+            <!-- EQUIPO 2: TAILWIND OFENSIVO -->
+            <details style="background:#101820; border:1px solid var(--line); border-radius:12px; margin-bottom:12px; overflow:hidden;">
+                <summary style="background:#1a2533; padding:14px 18px; font-weight:700; color:var(--text); border-left:4px solid #f2bd4b; cursor:pointer;">
+                    💨 Equipo Tailwind Ofensivo · Crobat + Zapdos
+                </summary>
+                <div style="padding:16px;">
+                    <p class="small" style="margin-top:0; margin-bottom:12px;"><strong>Estrategia:</strong> Crobat pone Tailwind para duplicar la Velocidad del equipo. Zapdos es un atacante especial dominante (33% de uso en el meta) que también puede poner Tailwind. Tyranitar con Amuleto Claro ignora Intimidación. Metagross y Hydreigon aportan cobertura y daño. Es un equipo muy ofensivo y fácil de usar [citation:3][citation:6].</p>
+                    <div class="cards" style="grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));">
+                        <div class="card" style="background:#18212d;">
+                            <div class="card-top poison"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/169.png"><div><h3>Crobat</h3><div class="role">Tailwind / Soporte</div></div></div>
+                            <div class="card-body"><div class="stats"><span>Habilidad</span><span>Foco Interno</span><span>Objeto</span><span>Gema Voladora / Restos</span><span>Naturaleza</span><span>Alegre</span></div><div class="moves"><b class="type-flying">Tailwind <span class="type-tag">Volador</span></b><b class="type-flying">Acróbata <span class="type-tag">Volador</span></b><b class="type-normal">Superdiente <span class="type-tag">Normal</span></b><b class="type-normal">Protección <span class="type-tag">Normal</span></b></div></div>
+                        </div>
+                        <div class="card" style="background:#18212d;">
+                            <div class="card-top electric"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/145.png"><div><h3>Zapdos</h3><div class="role">Atacante especial / Tailwind</div></div></div>
+                            <div class="card-body"><div class="stats"><span>Habilidad</span><span>Presión</span><span>Objeto</span><span>Capa Furtiva / Gema Eléctrica</span><span>Naturaleza</span><span>Miedosa</span></div><div class="moves"><b class="type-electric">Descarga <span class="type-tag">Eléctrico</span></b><b class="type-flying">Vendaval <span class="type-tag">Volador</span></b><b class="type-flying">Tailwind <span class="type-tag">Volador</span></b><b class="type-normal">Protección <span class="type-tag">Normal</span></b></div></div>
+                        </div>
+                        <div class="card" style="background:#18212d;">
+                            <div class="card-top dark"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/248.png"><div><h3>Tyranitar</h3><div class="role">Atacante físico</div></div></div>
+                            <div class="card-body"><div class="stats"><span>Habilidad</span><span>Chorro Arena</span><span>Objeto</span><span>Amuleto Claro</span><span>Naturaleza</span><span>Firme</span></div><div class="moves"><b class="type-rock">Roca Afilada <span class="type-tag">Roca</span></b><b class="type-dark">Triturar <span class="type-tag">Siniestro</span></b><b class="type-fighting">Patada Baja <span class="type-tag">Lucha</span></b><b class="type-normal">Protección <span class="type-tag">Normal</span></b></div></div>
+                        </div>
+                        <div class="card" style="background:#18212d;">
+                            <div class="card-top steel"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/376.png"><div><h3>Metagross</h3><div class="role">Atacante físico / Tanque</div></div></div>
+                            <div class="card-body"><div class="stats"><span>Habilidad</span><span>Cuerpo Puro</span><span>Objeto</span><span>Chaleco Asalto</span><span>Naturaleza</span><span>Firme</span></div><div class="moves"><b class="type-steel">Puño Bala <span class="type-tag">Acero</span></b><b class="type-steel">Golpe Pesado <span class="type-tag">Acero</span></b><b class="type-ground">Terremoto <span class="type-tag">Tierra</span></b><b class="type-ice">Puño Hielo <span class="type-tag">Hielo</span></b></div></div>
+                        </div>
+                        <div class="card" style="background:#18212d;">
+                            <div class="card-top dark"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/635.png"><div><h3>Hydreigon</h3><div class="role">Atacante especial</div></div></div>
+                            <div class="card-body"><div class="stats"><span>Habilidad</span><span>Levitación</span><span>Objeto</span><span>Espray Bucal</span><span>Naturaleza</span><span>Miedosa</span></div><div class="moves"><b class="type-dragon">Pulso Dragón <span class="type-tag">Dragón</span></b><b class="type-fire">Onda Ígnea <span class="type-tag">Fuego</span></b><b class="type-dark">Alarido <span class="type-tag">Siniestro</span></b><b class="type-normal">Protección <span class="type-tag">Normal</span></b></div></div>
+                        </div>
+                    </div>
+                </div>
+            </details>
+
+            <!-- EQUIPO 3: SOL + TRICK ROOM -->
+            <details style="background:#101820; border:1px solid var(--line); border-radius:12px; margin-bottom:12px; overflow:hidden;">
+                <summary style="background:#1a2533; padding:14px 18px; font-weight:700; color:var(--text); border-left:4px solid #ff7a59; cursor:pointer;">
+                    ☀️ Equipo Sol + Trick Room · Torkoal + Porygon2
+                </summary>
+                <div style="padding:16px;">
+                    <p class="small" style="margin-top:0; margin-bottom:12px;"><strong>Estrategia:</strong> Porygon2 pone Trick Room para invertir el orden de velocidad. Torkoal con Sequía activa el sol y barre con Estallido. Hitmontop y Jumpluff ayudan a poner Trick Room. Machamp aporta daño físico. Es un equipo más técnico pero muy potente [citation:1].</p>
+                    <div class="cards" style="grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));">
+                        <div class="card" style="background:#18212d;">
+                            <div class="card-top normal"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/233.png"><div><h3>Porygon2</h3><div class="role">Trick Room / Soporte</div></div></div>
+                            <div class="card-body"><div class="stats"><span>Habilidad</span><span>Descarga / Rastreo</span><span>Objeto</span><span>Mineral Evol</span><span>Naturaleza</span><span>Serena</span></div><div class="moves"><b class="type-psychic">Trick Room <span class="type-tag">Psíquico</span></b><b class="type-ice">Rayo Hielo <span class="type-tag">Hielo</span></b><b class="type-normal">Protección <span class="type-tag">Normal</span></b><b class="type-electric">Onda Trueno <span class="type-tag">Eléctrico</span></b></div></div>
+                        </div>
+                        <div class="card" style="background:#18212d;">
+                            <div class="card-top fire"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/324.png"><div><h3>Torkoal</h3><div class="role">Sweeper especial / Sol</div></div></div>
+                            <div class="card-body"><div class="stats"><span>Habilidad</span><span>Sequía</span><span>Objeto</span><span>Gafas Elegidas / Carbón</span><span>Naturaleza</span><span>Modesta</span></div><div class="moves"><b class="type-fire">Estallido <span class="type-tag">Fuego</span></b><b class="type-fire">Lanzallamas <span class="type-tag">Fuego</span></b><b class="type-normal">Protección <span class="type-tag">Normal</span></b><b class="type-ground">Tierra Viva <span class="type-tag">Tierra</span></b></div></div>
+                        </div>
+                        <div class="card" style="background:#18212d;">
+                            <div class="card-top fighting"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/237.png"><div><h3>Hitmontop</h3><div class="role">Soporte físico</div></div></div>
+                            <div class="card-body"><div class="stats"><span>Habilidad</span><span>Intimidación</span><span>Objeto</span><span>Restos / Baya Zidra</span><span>Naturaleza</span><span>Firme</span></div><div class="moves"><b class="type-fighting">Puño Drenaje <span class="type-tag">Lucha</span></b><b class="type-normal">Señuelo <span class="type-tag">Normal</span></b><b class="type-fighting">Giro Rápido <span class="type-tag">Lucha</span></b><b class="type-normal">Protección <span class="type-tag">Normal</span></b></div></div>
+                        </div>
+                        <div class="card" style="background:#18212d;">
+                            <div class="card-top grass"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/189.png"><div><h3>Jumpluff</h3><div class="role">Soporte / Control</div></div></div>
+                            <div class="card-body"><div class="stats"><span>Habilidad</span><span>Bromista</span><span>Objeto</span><span>Banda Focus</span><span>Naturaleza</span><span>Miedosa</span></div><div class="moves"><b class="type-grass">Espora <span class="type-tag">Planta</span></b><b class="type-normal">Mofa <span class="type-tag">Siniestro</span></b><b class="type-flying">Tailwind <span class="type-tag">Volador</span></b><b class="type-normal">Protección <span class="type-tag">Normal</span></b></div></div>
+                        </div>
+                        <div class="card" style="background:#18212d;">
+                            <div class="card-top fighting"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/68.png"><div><h3>Machamp</h3><div class="role">Atacante físico</div></div></div>
+                            <div class="card-body"><div class="stats"><span>Habilidad</span><span>Agallas / Foco Interno</span><span>Objeto</span><span>Cinta Elegida / Restos</span><span>Naturaleza</span><span>Firme</span></div><div class="moves"><b class="type-fighting">A Bocajarro <span class="type-tag">Lucha</span></b><b class="type-rock">Roca Afilada <span class="type-tag">Roca</span></b><b class="type-dark">Triturar <span class="type-tag">Siniestro</span></b><b class="type-normal">Protección <span class="type-tag">Normal</span></b></div></div>
+                        </div>
+                    </div>
+                </div>
+            </details>
+
+            <!-- EQUIPO 4: BALANCEADO (SAND/RAIN) -->
+            <details style="background:#101820; border:1px solid var(--line); border-radius:12px; margin-bottom:12px; overflow:hidden;">
+                <summary style="background:#1a2533; padding:14px 18px; font-weight:700; color:var(--text); border-left:4px solid #38c98b; cursor:pointer;">
+                    ⚖️ Equipo Balanceado · Rotom-Wash + Conkeldurr
+                </summary>
+                <div style="padding:16px;">
+                    <p class="small" style="margin-top:0; margin-bottom:12px;"><strong>Estrategia:</strong> Un equipo más balanceado con Rotom-Wash como pivot defensivo, Conkeldurr como atacante físico, Heatran como muro especial, y Dusclops como soporte con Fuego Fatuo. Es un equipo que se adapta bien a distintos rivales. Esta es una composición común en torneos [citation:3].</p>
+                    <div class="cards" style="grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));">
+                        <div class="card" style="background:#18212d;">
+                            <div class="card-top water"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/479.png"><div><h3>Rotom-Wash</h3><div class="role">Pivot defensivo</div></div></div>
+                            <div class="card-body"><div class="stats"><span>Habilidad</span><span>Levitación</span><span>Objeto</span><span>Restos</span><span>Naturaleza</span><span>Modesta</span></div><div class="moves"><b class="type-electric">Voltio Cambio <span class="type-tag">Eléctrico</span></b><b class="type-water">Hidrobomba <span class="type-tag">Agua</span></b><b class="type-fire">Fuego Fatuo <span class="type-tag">Fuego</span></b><b class="type-normal">Dolor Divided <span class="type-tag">Normal</span></b></div></div>
+                        </div>
+                        <div class="card" style="background:#18212d;">
+                            <div class="card-top fighting"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/534.png"><div><h3>Conkeldurr</h3><div class="role">Atacante físico</div></div></div>
+                            <div class="card-body"><div class="stats"><span>Habilidad</span><span>Agallas / Potencia</span><span>Objeto</span><span>Orbe Fuego / Restos</span><span>Naturaleza</span><span>Firme</span></div><div class="moves"><b class="type-fighting">A Bocajarro <span class="type-tag">Lucha</span></b><b class="type-fighting">Puño Drenaje <span class="type-tag">Lucha</span></b><b class="type-rock">Roca Afilada <span class="type-tag">Roca</span></b><b class="type-normal">Protección <span class="type-tag">Normal</span></b></div></div>
+                        </div>
+                        <div class="card" style="background:#18212d;">
+                            <div class="card-top fire"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/485.png"><div><h3>Heatran</h3><div class="role">Muro especial / Cobertura</div></div></div>
+                            <div class="card-body"><div class="stats"><span>Habilidad</span><span>Absorbe Fuego</span><span>Objeto</span><span>Restos / Gafas Elegidas</span><span>Naturaleza</span><span>Modesta</span></div><div class="moves"><b class="type-fire">Llamarada <span class="type-tag">Fuego</span></b><b class="type-ground">Tierra Viva <span class="type-tag">Tierra</span></b><b class="type-steel">Trampa Rocas <span class="type-tag">Roca</span></b><b class="type-normal">Protección <span class="type-tag">Normal</span></b></div></div>
+                        </div>
+                        <div class="card" style="background:#18212d;">
+                            <div class="card-top ghost"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/356.png"><div><h3>Dusclops</h3><div class="role">Soporte defensivo</div></div></div>
+                            <div class="card-body"><div class="stats"><span>Habilidad</span><span>Presión</span><span>Objeto</span><span>Mineral Evol / Restos</span><span>Naturaleza</span><span>Serena</span></div><div class="moves"><b class="type-fire">Fuego Fatuo <span class="type-tag">Fuego</span></b><b class="type-ghost">Bola Sombra <span class="type-tag">Fantasma</span></b><b class="type-normal">Dolor Divided <span class="type-tag">Normal</span></b><b class="type-normal">Protección <span class="type-tag">Normal</span></b></div></div>
+                        </div>
+                        <div class="card" style="background:#18212d;">
+                            <div class="card-top dragon"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/149.png"><div><h3>Dragonite</h3><div class="role">Atacante físico</div></div></div>
+                            <div class="card-body"><div class="stats"><span>Habilidad</span><span>Multiescama</span><span>Objeto</span><span>Cinta Elegida / Restos</span><span>Naturaleza</span><span>Firme</span></div><div class="moves"><b class="type-flying">Pájaro Osado <span class="type-tag">Volador</span></b><b class="type-dragon">Garra Dragón <span class="type-tag">Dragón</span></b><b class="type-ground">Terremoto <span class="type-tag">Tierra</span></b><b class="type-normal">Velocidad Extrema <span class="type-tag">Normal</span></b></div></div>
+                        </div>
+                    </div>
+                </div>
+            </details>
 
             <details>
                 <summary>Consejos para PvP</summary>
